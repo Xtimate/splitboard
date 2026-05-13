@@ -1,0 +1,7073 @@
+left_fn_row_esc_only:
+    x: 23.8125
+    'y': 0
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: esc_only
+        name: left_fn_row_esc_only
+        x: 1.75cx
+        zone:
+            columns:
+                esc:
+                    key:
+                        x: 1.75cx
+                    rows: {}
+                    name: esc
+                f1:
+                    key:
+                        x: 2.75cx
+                    rows: {}
+                    name: f1
+                f2:
+                    key:
+                        x: 3.75cx
+                    rows: {}
+                    name: f2
+                f3:
+                    key:
+                        x: 4.75cx
+                    rows: {}
+                    name: f3
+                f4:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: f4
+                f5:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: f5
+                f6:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: f6
+            rows:
+                only: {}
+            name: left_fn_row
+        col:
+            key:
+                x: 1.75cx
+            rows: {}
+            name: esc
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 0
+left_fn_row_f1_only:
+    x: 42.8625
+    'y': 0
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: f1_only
+        name: left_fn_row_f1_only
+        x: 2.75cx
+        zone:
+            columns:
+                esc:
+                    key:
+                        x: 1.75cx
+                    rows: {}
+                    name: esc
+                f1:
+                    key:
+                        x: 2.75cx
+                    rows: {}
+                    name: f1
+                f2:
+                    key:
+                        x: 3.75cx
+                    rows: {}
+                    name: f2
+                f3:
+                    key:
+                        x: 4.75cx
+                    rows: {}
+                    name: f3
+                f4:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: f4
+                f5:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: f5
+                f6:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: f6
+            rows:
+                only: {}
+            name: left_fn_row
+        col:
+            key:
+                x: 2.75cx
+            rows: {}
+            name: f1
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_fn_row_f2_only:
+    x: 61.9125
+    'y': 0
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: f2_only
+        name: left_fn_row_f2_only
+        x: 3.75cx
+        zone:
+            columns:
+                esc:
+                    key:
+                        x: 1.75cx
+                    rows: {}
+                    name: esc
+                f1:
+                    key:
+                        x: 2.75cx
+                    rows: {}
+                    name: f1
+                f2:
+                    key:
+                        x: 3.75cx
+                    rows: {}
+                    name: f2
+                f3:
+                    key:
+                        x: 4.75cx
+                    rows: {}
+                    name: f3
+                f4:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: f4
+                f5:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: f5
+                f6:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: f6
+            rows:
+                only: {}
+            name: left_fn_row
+        col:
+            key:
+                x: 3.75cx
+            rows: {}
+            name: f2
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_fn_row_f3_only:
+    x: 80.9625
+    'y': 0
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: f3_only
+        name: left_fn_row_f3_only
+        x: 4.75cx
+        zone:
+            columns:
+                esc:
+                    key:
+                        x: 1.75cx
+                    rows: {}
+                    name: esc
+                f1:
+                    key:
+                        x: 2.75cx
+                    rows: {}
+                    name: f1
+                f2:
+                    key:
+                        x: 3.75cx
+                    rows: {}
+                    name: f2
+                f3:
+                    key:
+                        x: 4.75cx
+                    rows: {}
+                    name: f3
+                f4:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: f4
+                f5:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: f5
+                f6:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: f6
+            rows:
+                only: {}
+            name: left_fn_row
+        col:
+            key:
+                x: 4.75cx
+            rows: {}
+            name: f3
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_fn_row_f4_only:
+    x: 100.0125
+    'y': 0
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: f4_only
+        name: left_fn_row_f4_only
+        x: 5.75cx
+        zone:
+            columns:
+                esc:
+                    key:
+                        x: 1.75cx
+                    rows: {}
+                    name: esc
+                f1:
+                    key:
+                        x: 2.75cx
+                    rows: {}
+                    name: f1
+                f2:
+                    key:
+                        x: 3.75cx
+                    rows: {}
+                    name: f2
+                f3:
+                    key:
+                        x: 4.75cx
+                    rows: {}
+                    name: f3
+                f4:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: f4
+                f5:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: f5
+                f6:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: f6
+            rows:
+                only: {}
+            name: left_fn_row
+        col:
+            key:
+                x: 5.75cx
+            rows: {}
+            name: f4
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_fn_row_f5_only:
+    x: 119.0625
+    'y': 0
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: f5_only
+        name: left_fn_row_f5_only
+        x: 6.75cx
+        zone:
+            columns:
+                esc:
+                    key:
+                        x: 1.75cx
+                    rows: {}
+                    name: esc
+                f1:
+                    key:
+                        x: 2.75cx
+                    rows: {}
+                    name: f1
+                f2:
+                    key:
+                        x: 3.75cx
+                    rows: {}
+                    name: f2
+                f3:
+                    key:
+                        x: 4.75cx
+                    rows: {}
+                    name: f3
+                f4:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: f4
+                f5:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: f5
+                f6:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: f6
+            rows:
+                only: {}
+            name: left_fn_row
+        col:
+            key:
+                x: 6.75cx
+            rows: {}
+            name: f5
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_fn_row_f6_only:
+    x: 138.1125
+    'y': 0
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: f6_only
+        name: left_fn_row_f6_only
+        x: 7.75cx
+        zone:
+            columns:
+                esc:
+                    key:
+                        x: 1.75cx
+                    rows: {}
+                    name: esc
+                f1:
+                    key:
+                        x: 2.75cx
+                    rows: {}
+                    name: f1
+                f2:
+                    key:
+                        x: 3.75cx
+                    rows: {}
+                    name: f2
+                f3:
+                    key:
+                        x: 4.75cx
+                    rows: {}
+                    name: f3
+                f4:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: f4
+                f5:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: f5
+                f6:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: f6
+            rows:
+                only: {}
+            name: left_fn_row
+        col:
+            key:
+                x: 7.75cx
+            rows: {}
+            name: f6
+        row: only
+        bind:
+            - 0
+            - 0
+            - 0
+            - 10
+left_num_row_m1_only:
+    x: 23.8125
+    'y': -33.3375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: m1_only
+        name: left_num_row_m1_only
+        x: -23.8125
+        zone:
+            columns:
+                m1:
+                    key:
+                        x: -23.8125
+                    rows: {}
+                    name: m1
+                grave:
+                    key:
+                        x: 1.75cx
+                    rows: {}
+                    name: grave
+                n1:
+                    key:
+                        x: 2.75cx
+                    rows: {}
+                    name: n1
+                n2:
+                    key:
+                        x: 3.75cx
+                    rows: {}
+                    name: n2
+                n3:
+                    key:
+                        x: 4.75cx
+                    rows: {}
+                    name: n3
+                n4:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: n4
+                n5:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: n5
+                n6:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: n6
+            rows:
+                only: {}
+            name: left_num_row
+        col:
+            key:
+                x: -23.8125
+            rows: {}
+            name: m1
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 0
+left_num_row_grave_only:
+    x: 42.8625
+    'y': -33.3375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: grave_only
+        name: left_num_row_grave_only
+        x: 1.75cx
+        zone:
+            columns:
+                m1:
+                    key:
+                        x: -23.8125
+                    rows: {}
+                    name: m1
+                grave:
+                    key:
+                        x: 1.75cx
+                    rows: {}
+                    name: grave
+                n1:
+                    key:
+                        x: 2.75cx
+                    rows: {}
+                    name: n1
+                n2:
+                    key:
+                        x: 3.75cx
+                    rows: {}
+                    name: n2
+                n3:
+                    key:
+                        x: 4.75cx
+                    rows: {}
+                    name: n3
+                n4:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: n4
+                n5:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: n5
+                n6:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: n6
+            rows:
+                only: {}
+            name: left_num_row
+        col:
+            key:
+                x: 1.75cx
+            rows: {}
+            name: grave
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_num_row_n1_only:
+    x: 61.9125
+    'y': -33.3375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: n1_only
+        name: left_num_row_n1_only
+        x: 2.75cx
+        zone:
+            columns:
+                m1:
+                    key:
+                        x: -23.8125
+                    rows: {}
+                    name: m1
+                grave:
+                    key:
+                        x: 1.75cx
+                    rows: {}
+                    name: grave
+                n1:
+                    key:
+                        x: 2.75cx
+                    rows: {}
+                    name: n1
+                n2:
+                    key:
+                        x: 3.75cx
+                    rows: {}
+                    name: n2
+                n3:
+                    key:
+                        x: 4.75cx
+                    rows: {}
+                    name: n3
+                n4:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: n4
+                n5:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: n5
+                n6:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: n6
+            rows:
+                only: {}
+            name: left_num_row
+        col:
+            key:
+                x: 2.75cx
+            rows: {}
+            name: n1
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_num_row_n2_only:
+    x: 80.9625
+    'y': -33.3375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: n2_only
+        name: left_num_row_n2_only
+        x: 3.75cx
+        zone:
+            columns:
+                m1:
+                    key:
+                        x: -23.8125
+                    rows: {}
+                    name: m1
+                grave:
+                    key:
+                        x: 1.75cx
+                    rows: {}
+                    name: grave
+                n1:
+                    key:
+                        x: 2.75cx
+                    rows: {}
+                    name: n1
+                n2:
+                    key:
+                        x: 3.75cx
+                    rows: {}
+                    name: n2
+                n3:
+                    key:
+                        x: 4.75cx
+                    rows: {}
+                    name: n3
+                n4:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: n4
+                n5:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: n5
+                n6:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: n6
+            rows:
+                only: {}
+            name: left_num_row
+        col:
+            key:
+                x: 3.75cx
+            rows: {}
+            name: n2
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_num_row_n3_only:
+    x: 100.0125
+    'y': -33.3375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: n3_only
+        name: left_num_row_n3_only
+        x: 4.75cx
+        zone:
+            columns:
+                m1:
+                    key:
+                        x: -23.8125
+                    rows: {}
+                    name: m1
+                grave:
+                    key:
+                        x: 1.75cx
+                    rows: {}
+                    name: grave
+                n1:
+                    key:
+                        x: 2.75cx
+                    rows: {}
+                    name: n1
+                n2:
+                    key:
+                        x: 3.75cx
+                    rows: {}
+                    name: n2
+                n3:
+                    key:
+                        x: 4.75cx
+                    rows: {}
+                    name: n3
+                n4:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: n4
+                n5:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: n5
+                n6:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: n6
+            rows:
+                only: {}
+            name: left_num_row
+        col:
+            key:
+                x: 4.75cx
+            rows: {}
+            name: n3
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_num_row_n4_only:
+    x: 119.0625
+    'y': -33.3375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: n4_only
+        name: left_num_row_n4_only
+        x: 5.75cx
+        zone:
+            columns:
+                m1:
+                    key:
+                        x: -23.8125
+                    rows: {}
+                    name: m1
+                grave:
+                    key:
+                        x: 1.75cx
+                    rows: {}
+                    name: grave
+                n1:
+                    key:
+                        x: 2.75cx
+                    rows: {}
+                    name: n1
+                n2:
+                    key:
+                        x: 3.75cx
+                    rows: {}
+                    name: n2
+                n3:
+                    key:
+                        x: 4.75cx
+                    rows: {}
+                    name: n3
+                n4:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: n4
+                n5:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: n5
+                n6:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: n6
+            rows:
+                only: {}
+            name: left_num_row
+        col:
+            key:
+                x: 5.75cx
+            rows: {}
+            name: n4
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_num_row_n5_only:
+    x: 138.1125
+    'y': -33.3375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: n5_only
+        name: left_num_row_n5_only
+        x: 6.75cx
+        zone:
+            columns:
+                m1:
+                    key:
+                        x: -23.8125
+                    rows: {}
+                    name: m1
+                grave:
+                    key:
+                        x: 1.75cx
+                    rows: {}
+                    name: grave
+                n1:
+                    key:
+                        x: 2.75cx
+                    rows: {}
+                    name: n1
+                n2:
+                    key:
+                        x: 3.75cx
+                    rows: {}
+                    name: n2
+                n3:
+                    key:
+                        x: 4.75cx
+                    rows: {}
+                    name: n3
+                n4:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: n4
+                n5:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: n5
+                n6:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: n6
+            rows:
+                only: {}
+            name: left_num_row
+        col:
+            key:
+                x: 6.75cx
+            rows: {}
+            name: n5
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_num_row_n6_only:
+    x: 157.1625
+    'y': -33.3375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: n6_only
+        name: left_num_row_n6_only
+        x: 7.75cx
+        zone:
+            columns:
+                m1:
+                    key:
+                        x: -23.8125
+                    rows: {}
+                    name: m1
+                grave:
+                    key:
+                        x: 1.75cx
+                    rows: {}
+                    name: grave
+                n1:
+                    key:
+                        x: 2.75cx
+                    rows: {}
+                    name: n1
+                n2:
+                    key:
+                        x: 3.75cx
+                    rows: {}
+                    name: n2
+                n3:
+                    key:
+                        x: 4.75cx
+                    rows: {}
+                    name: n3
+                n4:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: n4
+                n5:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: n5
+                n6:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: n6
+            rows:
+                only: {}
+            name: left_num_row
+        col:
+            key:
+                x: 7.75cx
+            rows: {}
+            name: n6
+        row: only
+        bind:
+            - 0
+            - 0
+            - 0
+            - 10
+left_top_row_m2_only:
+    x: 14.2875
+    'y': -52.3875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: m2_only
+        name: left_top_row_m2_only
+        x: -14.2875
+        zone:
+            columns:
+                m2:
+                    key:
+                        x: -14.2875
+                    rows: {}
+                    name: m2
+                tab:
+                    key:
+                        x: 2.5cx
+                    rows: {}
+                    name: tab
+                q:
+                    key:
+                        x: 3.75cx
+                    rows: {}
+                    name: q
+                w:
+                    key:
+                        x: 4.75cx
+                    rows: {}
+                    name: w
+                e:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: e
+                r:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: r
+                t:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: t
+            rows:
+                only: {}
+            name: left_top_row
+        col:
+            key:
+                x: -14.2875
+            rows: {}
+            name: m2
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 0
+left_top_row_tab_only:
+    x: 33.3375
+    'y': -52.3875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: tab_only
+        name: left_top_row_tab_only
+        x: 2.5cx
+        zone:
+            columns:
+                m2:
+                    key:
+                        x: -14.2875
+                    rows: {}
+                    name: m2
+                tab:
+                    key:
+                        x: 2.5cx
+                    rows: {}
+                    name: tab
+                q:
+                    key:
+                        x: 3.75cx
+                    rows: {}
+                    name: q
+                w:
+                    key:
+                        x: 4.75cx
+                    rows: {}
+                    name: w
+                e:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: e
+                r:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: r
+                t:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: t
+            rows:
+                only: {}
+            name: left_top_row
+        col:
+            key:
+                x: 2.5cx
+            rows: {}
+            name: tab
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_top_row_q_only:
+    x: 52.3875
+    'y': -52.3875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: q_only
+        name: left_top_row_q_only
+        x: 3.75cx
+        zone:
+            columns:
+                m2:
+                    key:
+                        x: -14.2875
+                    rows: {}
+                    name: m2
+                tab:
+                    key:
+                        x: 2.5cx
+                    rows: {}
+                    name: tab
+                q:
+                    key:
+                        x: 3.75cx
+                    rows: {}
+                    name: q
+                w:
+                    key:
+                        x: 4.75cx
+                    rows: {}
+                    name: w
+                e:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: e
+                r:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: r
+                t:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: t
+            rows:
+                only: {}
+            name: left_top_row
+        col:
+            key:
+                x: 3.75cx
+            rows: {}
+            name: q
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_top_row_w_only:
+    x: 71.4375
+    'y': -52.3875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: w_only
+        name: left_top_row_w_only
+        x: 4.75cx
+        zone:
+            columns:
+                m2:
+                    key:
+                        x: -14.2875
+                    rows: {}
+                    name: m2
+                tab:
+                    key:
+                        x: 2.5cx
+                    rows: {}
+                    name: tab
+                q:
+                    key:
+                        x: 3.75cx
+                    rows: {}
+                    name: q
+                w:
+                    key:
+                        x: 4.75cx
+                    rows: {}
+                    name: w
+                e:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: e
+                r:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: r
+                t:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: t
+            rows:
+                only: {}
+            name: left_top_row
+        col:
+            key:
+                x: 4.75cx
+            rows: {}
+            name: w
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_top_row_e_only:
+    x: 90.4875
+    'y': -52.3875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: e_only
+        name: left_top_row_e_only
+        x: 5.75cx
+        zone:
+            columns:
+                m2:
+                    key:
+                        x: -14.2875
+                    rows: {}
+                    name: m2
+                tab:
+                    key:
+                        x: 2.5cx
+                    rows: {}
+                    name: tab
+                q:
+                    key:
+                        x: 3.75cx
+                    rows: {}
+                    name: q
+                w:
+                    key:
+                        x: 4.75cx
+                    rows: {}
+                    name: w
+                e:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: e
+                r:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: r
+                t:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: t
+            rows:
+                only: {}
+            name: left_top_row
+        col:
+            key:
+                x: 5.75cx
+            rows: {}
+            name: e
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_top_row_r_only:
+    x: 109.5375
+    'y': -52.3875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: r_only
+        name: left_top_row_r_only
+        x: 6.75cx
+        zone:
+            columns:
+                m2:
+                    key:
+                        x: -14.2875
+                    rows: {}
+                    name: m2
+                tab:
+                    key:
+                        x: 2.5cx
+                    rows: {}
+                    name: tab
+                q:
+                    key:
+                        x: 3.75cx
+                    rows: {}
+                    name: q
+                w:
+                    key:
+                        x: 4.75cx
+                    rows: {}
+                    name: w
+                e:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: e
+                r:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: r
+                t:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: t
+            rows:
+                only: {}
+            name: left_top_row
+        col:
+            key:
+                x: 6.75cx
+            rows: {}
+            name: r
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_top_row_t_only:
+    x: 128.5875
+    'y': -52.3875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: t_only
+        name: left_top_row_t_only
+        x: 7.75cx
+        zone:
+            columns:
+                m2:
+                    key:
+                        x: -14.2875
+                    rows: {}
+                    name: m2
+                tab:
+                    key:
+                        x: 2.5cx
+                    rows: {}
+                    name: tab
+                q:
+                    key:
+                        x: 3.75cx
+                    rows: {}
+                    name: q
+                w:
+                    key:
+                        x: 4.75cx
+                    rows: {}
+                    name: w
+                e:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: e
+                r:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: r
+                t:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: t
+            rows:
+                only: {}
+            name: left_top_row
+        col:
+            key:
+                x: 7.75cx
+            rows: {}
+            name: t
+        row: only
+        bind:
+            - 0
+            - 0
+            - 0
+            - 10
+left_home_row_m3_only:
+    x: 9.525
+    'y': -71.4375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: m3_only
+        name: left_home_row_m3_only
+        x: -9.525
+        zone:
+            columns:
+                m3:
+                    key:
+                        x: -9.525
+                    rows: {}
+                    name: m3
+                caps:
+                    key:
+                        x: 2.88cx
+                    rows: {}
+                    name: caps
+                a:
+                    key:
+                        x: 4.25cx
+                    rows: {}
+                    name: a
+                s:
+                    key:
+                        x: 5.25cx
+                    rows: {}
+                    name: s
+                d:
+                    key:
+                        x: 6.25cx
+                    rows: {}
+                    name: d
+                f:
+                    key:
+                        x: 7.25cx
+                    rows: {}
+                    name: f
+                g:
+                    key:
+                        x: 8.25cx
+                    rows: {}
+                    name: g
+            rows:
+                only: {}
+            name: left_home_row
+        col:
+            key:
+                x: -9.525
+            rows: {}
+            name: m3
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 0
+left_home_row_caps_only:
+    x: 28.575000000000003
+    'y': -71.4375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: caps_only
+        name: left_home_row_caps_only
+        x: 2.88cx
+        zone:
+            columns:
+                m3:
+                    key:
+                        x: -9.525
+                    rows: {}
+                    name: m3
+                caps:
+                    key:
+                        x: 2.88cx
+                    rows: {}
+                    name: caps
+                a:
+                    key:
+                        x: 4.25cx
+                    rows: {}
+                    name: a
+                s:
+                    key:
+                        x: 5.25cx
+                    rows: {}
+                    name: s
+                d:
+                    key:
+                        x: 6.25cx
+                    rows: {}
+                    name: d
+                f:
+                    key:
+                        x: 7.25cx
+                    rows: {}
+                    name: f
+                g:
+                    key:
+                        x: 8.25cx
+                    rows: {}
+                    name: g
+            rows:
+                only: {}
+            name: left_home_row
+        col:
+            key:
+                x: 2.88cx
+            rows: {}
+            name: caps
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_home_row_a_only:
+    x: 47.625
+    'y': -71.4375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: a_only
+        name: left_home_row_a_only
+        x: 4.25cx
+        zone:
+            columns:
+                m3:
+                    key:
+                        x: -9.525
+                    rows: {}
+                    name: m3
+                caps:
+                    key:
+                        x: 2.88cx
+                    rows: {}
+                    name: caps
+                a:
+                    key:
+                        x: 4.25cx
+                    rows: {}
+                    name: a
+                s:
+                    key:
+                        x: 5.25cx
+                    rows: {}
+                    name: s
+                d:
+                    key:
+                        x: 6.25cx
+                    rows: {}
+                    name: d
+                f:
+                    key:
+                        x: 7.25cx
+                    rows: {}
+                    name: f
+                g:
+                    key:
+                        x: 8.25cx
+                    rows: {}
+                    name: g
+            rows:
+                only: {}
+            name: left_home_row
+        col:
+            key:
+                x: 4.25cx
+            rows: {}
+            name: a
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_home_row_s_only:
+    x: 66.675
+    'y': -71.4375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: s_only
+        name: left_home_row_s_only
+        x: 5.25cx
+        zone:
+            columns:
+                m3:
+                    key:
+                        x: -9.525
+                    rows: {}
+                    name: m3
+                caps:
+                    key:
+                        x: 2.88cx
+                    rows: {}
+                    name: caps
+                a:
+                    key:
+                        x: 4.25cx
+                    rows: {}
+                    name: a
+                s:
+                    key:
+                        x: 5.25cx
+                    rows: {}
+                    name: s
+                d:
+                    key:
+                        x: 6.25cx
+                    rows: {}
+                    name: d
+                f:
+                    key:
+                        x: 7.25cx
+                    rows: {}
+                    name: f
+                g:
+                    key:
+                        x: 8.25cx
+                    rows: {}
+                    name: g
+            rows:
+                only: {}
+            name: left_home_row
+        col:
+            key:
+                x: 5.25cx
+            rows: {}
+            name: s
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_home_row_d_only:
+    x: 85.72500000000001
+    'y': -71.4375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: d_only
+        name: left_home_row_d_only
+        x: 6.25cx
+        zone:
+            columns:
+                m3:
+                    key:
+                        x: -9.525
+                    rows: {}
+                    name: m3
+                caps:
+                    key:
+                        x: 2.88cx
+                    rows: {}
+                    name: caps
+                a:
+                    key:
+                        x: 4.25cx
+                    rows: {}
+                    name: a
+                s:
+                    key:
+                        x: 5.25cx
+                    rows: {}
+                    name: s
+                d:
+                    key:
+                        x: 6.25cx
+                    rows: {}
+                    name: d
+                f:
+                    key:
+                        x: 7.25cx
+                    rows: {}
+                    name: f
+                g:
+                    key:
+                        x: 8.25cx
+                    rows: {}
+                    name: g
+            rows:
+                only: {}
+            name: left_home_row
+        col:
+            key:
+                x: 6.25cx
+            rows: {}
+            name: d
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_home_row_f_only:
+    x: 104.775
+    'y': -71.4375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: f_only
+        name: left_home_row_f_only
+        x: 7.25cx
+        zone:
+            columns:
+                m3:
+                    key:
+                        x: -9.525
+                    rows: {}
+                    name: m3
+                caps:
+                    key:
+                        x: 2.88cx
+                    rows: {}
+                    name: caps
+                a:
+                    key:
+                        x: 4.25cx
+                    rows: {}
+                    name: a
+                s:
+                    key:
+                        x: 5.25cx
+                    rows: {}
+                    name: s
+                d:
+                    key:
+                        x: 6.25cx
+                    rows: {}
+                    name: d
+                f:
+                    key:
+                        x: 7.25cx
+                    rows: {}
+                    name: f
+                g:
+                    key:
+                        x: 8.25cx
+                    rows: {}
+                    name: g
+            rows:
+                only: {}
+            name: left_home_row
+        col:
+            key:
+                x: 7.25cx
+            rows: {}
+            name: f
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_home_row_g_only:
+    x: 123.825
+    'y': -71.4375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: g_only
+        name: left_home_row_g_only
+        x: 8.25cx
+        zone:
+            columns:
+                m3:
+                    key:
+                        x: -9.525
+                    rows: {}
+                    name: m3
+                caps:
+                    key:
+                        x: 2.88cx
+                    rows: {}
+                    name: caps
+                a:
+                    key:
+                        x: 4.25cx
+                    rows: {}
+                    name: a
+                s:
+                    key:
+                        x: 5.25cx
+                    rows: {}
+                    name: s
+                d:
+                    key:
+                        x: 6.25cx
+                    rows: {}
+                    name: d
+                f:
+                    key:
+                        x: 7.25cx
+                    rows: {}
+                    name: f
+                g:
+                    key:
+                        x: 8.25cx
+                    rows: {}
+                    name: g
+            rows:
+                only: {}
+            name: left_home_row
+        col:
+            key:
+                x: 8.25cx
+            rows: {}
+            name: g
+        row: only
+        bind:
+            - 0
+            - 0
+            - 0
+            - 10
+left_bot_row_m4_only:
+    x: 0
+    'y': -90.4875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: m4_only
+        name: left_bot_row_m4_only
+        x: 0
+        zone:
+            columns:
+                m4:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: m4
+                lshift:
+                    key:
+                        x: 3.63cx
+                    rows: {}
+                    name: lshift
+                z:
+                    key:
+                        x: 5.25cx
+                    rows: {}
+                    name: z
+                x:
+                    key:
+                        x: 6.25cx
+                    rows: {}
+                    name: x
+                c:
+                    key:
+                        x: 7.25cx
+                    rows: {}
+                    name: c
+                v:
+                    key:
+                        x: 8.25cx
+                    rows: {}
+                    name: v
+                b:
+                    key:
+                        x: 9.25cx
+                    rows: {}
+                    name: b
+            rows:
+                only: {}
+            name: left_bot_row
+        col:
+            key:
+                x: 0
+            rows: {}
+            name: m4
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 0
+left_bot_row_lshift_only:
+    x: 19.05
+    'y': -90.4875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: lshift_only
+        name: left_bot_row_lshift_only
+        x: 3.63cx
+        zone:
+            columns:
+                m4:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: m4
+                lshift:
+                    key:
+                        x: 3.63cx
+                    rows: {}
+                    name: lshift
+                z:
+                    key:
+                        x: 5.25cx
+                    rows: {}
+                    name: z
+                x:
+                    key:
+                        x: 6.25cx
+                    rows: {}
+                    name: x
+                c:
+                    key:
+                        x: 7.25cx
+                    rows: {}
+                    name: c
+                v:
+                    key:
+                        x: 8.25cx
+                    rows: {}
+                    name: v
+                b:
+                    key:
+                        x: 9.25cx
+                    rows: {}
+                    name: b
+            rows:
+                only: {}
+            name: left_bot_row
+        col:
+            key:
+                x: 3.63cx
+            rows: {}
+            name: lshift
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_bot_row_z_only:
+    x: 38.1
+    'y': -90.4875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: z_only
+        name: left_bot_row_z_only
+        x: 5.25cx
+        zone:
+            columns:
+                m4:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: m4
+                lshift:
+                    key:
+                        x: 3.63cx
+                    rows: {}
+                    name: lshift
+                z:
+                    key:
+                        x: 5.25cx
+                    rows: {}
+                    name: z
+                x:
+                    key:
+                        x: 6.25cx
+                    rows: {}
+                    name: x
+                c:
+                    key:
+                        x: 7.25cx
+                    rows: {}
+                    name: c
+                v:
+                    key:
+                        x: 8.25cx
+                    rows: {}
+                    name: v
+                b:
+                    key:
+                        x: 9.25cx
+                    rows: {}
+                    name: b
+            rows:
+                only: {}
+            name: left_bot_row
+        col:
+            key:
+                x: 5.25cx
+            rows: {}
+            name: z
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_bot_row_x_only:
+    x: 57.15
+    'y': -90.4875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: x_only
+        name: left_bot_row_x_only
+        x: 6.25cx
+        zone:
+            columns:
+                m4:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: m4
+                lshift:
+                    key:
+                        x: 3.63cx
+                    rows: {}
+                    name: lshift
+                z:
+                    key:
+                        x: 5.25cx
+                    rows: {}
+                    name: z
+                x:
+                    key:
+                        x: 6.25cx
+                    rows: {}
+                    name: x
+                c:
+                    key:
+                        x: 7.25cx
+                    rows: {}
+                    name: c
+                v:
+                    key:
+                        x: 8.25cx
+                    rows: {}
+                    name: v
+                b:
+                    key:
+                        x: 9.25cx
+                    rows: {}
+                    name: b
+            rows:
+                only: {}
+            name: left_bot_row
+        col:
+            key:
+                x: 6.25cx
+            rows: {}
+            name: x
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_bot_row_c_only:
+    x: 76.2
+    'y': -90.4875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: c_only
+        name: left_bot_row_c_only
+        x: 7.25cx
+        zone:
+            columns:
+                m4:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: m4
+                lshift:
+                    key:
+                        x: 3.63cx
+                    rows: {}
+                    name: lshift
+                z:
+                    key:
+                        x: 5.25cx
+                    rows: {}
+                    name: z
+                x:
+                    key:
+                        x: 6.25cx
+                    rows: {}
+                    name: x
+                c:
+                    key:
+                        x: 7.25cx
+                    rows: {}
+                    name: c
+                v:
+                    key:
+                        x: 8.25cx
+                    rows: {}
+                    name: v
+                b:
+                    key:
+                        x: 9.25cx
+                    rows: {}
+                    name: b
+            rows:
+                only: {}
+            name: left_bot_row
+        col:
+            key:
+                x: 7.25cx
+            rows: {}
+            name: c
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_bot_row_v_only:
+    x: 95.25
+    'y': -90.4875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: v_only
+        name: left_bot_row_v_only
+        x: 8.25cx
+        zone:
+            columns:
+                m4:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: m4
+                lshift:
+                    key:
+                        x: 3.63cx
+                    rows: {}
+                    name: lshift
+                z:
+                    key:
+                        x: 5.25cx
+                    rows: {}
+                    name: z
+                x:
+                    key:
+                        x: 6.25cx
+                    rows: {}
+                    name: x
+                c:
+                    key:
+                        x: 7.25cx
+                    rows: {}
+                    name: c
+                v:
+                    key:
+                        x: 8.25cx
+                    rows: {}
+                    name: v
+                b:
+                    key:
+                        x: 9.25cx
+                    rows: {}
+                    name: b
+            rows:
+                only: {}
+            name: left_bot_row
+        col:
+            key:
+                x: 8.25cx
+            rows: {}
+            name: v
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_bot_row_b_only:
+    x: 114.3
+    'y': -90.4875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: b_only
+        name: left_bot_row_b_only
+        x: 9.25cx
+        zone:
+            columns:
+                m4:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: m4
+                lshift:
+                    key:
+                        x: 3.63cx
+                    rows: {}
+                    name: lshift
+                z:
+                    key:
+                        x: 5.25cx
+                    rows: {}
+                    name: z
+                x:
+                    key:
+                        x: 6.25cx
+                    rows: {}
+                    name: x
+                c:
+                    key:
+                        x: 7.25cx
+                    rows: {}
+                    name: c
+                v:
+                    key:
+                        x: 8.25cx
+                    rows: {}
+                    name: v
+                b:
+                    key:
+                        x: 9.25cx
+                    rows: {}
+                    name: b
+            rows:
+                only: {}
+            name: left_bot_row
+        col:
+            key:
+                x: 9.25cx
+            rows: {}
+            name: b
+        row: only
+        bind:
+            - 0
+            - 0
+            - 0
+            - 10
+left_mod_row_m5_only:
+    x: 0
+    'y': -109.5375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: m5_only
+        name: left_mod_row_m5_only
+        x: 0
+        zone:
+            columns:
+                m5:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: m5
+                lctrl:
+                    key:
+                        x: 3.13cx
+                    rows: {}
+                    name: lctrl
+                lwin:
+                    key:
+                        x: 4.38cx
+                    rows: {}
+                    name: lwin
+                lalt:
+                    key:
+                        x: 5.63cx
+                    rows: {}
+                    name: lalt
+                fn:
+                    key:
+                        x: 6.88cx
+                    rows: {}
+                    name: fn
+                lspace:
+                    key:
+                        x: 8.63cx
+                    rows: {}
+                    name: lspace
+            rows:
+                only: {}
+            name: left_mod_row
+        col:
+            key:
+                x: 0
+            rows: {}
+            name: m5
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 0
+left_mod_row_lctrl_only:
+    x: 19.05
+    'y': -109.5375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: lctrl_only
+        name: left_mod_row_lctrl_only
+        x: 3.13cx
+        zone:
+            columns:
+                m5:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: m5
+                lctrl:
+                    key:
+                        x: 3.13cx
+                    rows: {}
+                    name: lctrl
+                lwin:
+                    key:
+                        x: 4.38cx
+                    rows: {}
+                    name: lwin
+                lalt:
+                    key:
+                        x: 5.63cx
+                    rows: {}
+                    name: lalt
+                fn:
+                    key:
+                        x: 6.88cx
+                    rows: {}
+                    name: fn
+                lspace:
+                    key:
+                        x: 8.63cx
+                    rows: {}
+                    name: lspace
+            rows:
+                only: {}
+            name: left_mod_row
+        col:
+            key:
+                x: 3.13cx
+            rows: {}
+            name: lctrl
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_mod_row_lwin_only:
+    x: 38.1
+    'y': -109.5375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: lwin_only
+        name: left_mod_row_lwin_only
+        x: 4.38cx
+        zone:
+            columns:
+                m5:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: m5
+                lctrl:
+                    key:
+                        x: 3.13cx
+                    rows: {}
+                    name: lctrl
+                lwin:
+                    key:
+                        x: 4.38cx
+                    rows: {}
+                    name: lwin
+                lalt:
+                    key:
+                        x: 5.63cx
+                    rows: {}
+                    name: lalt
+                fn:
+                    key:
+                        x: 6.88cx
+                    rows: {}
+                    name: fn
+                lspace:
+                    key:
+                        x: 8.63cx
+                    rows: {}
+                    name: lspace
+            rows:
+                only: {}
+            name: left_mod_row
+        col:
+            key:
+                x: 4.38cx
+            rows: {}
+            name: lwin
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_mod_row_lalt_only:
+    x: 57.15
+    'y': -109.5375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: lalt_only
+        name: left_mod_row_lalt_only
+        x: 5.63cx
+        zone:
+            columns:
+                m5:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: m5
+                lctrl:
+                    key:
+                        x: 3.13cx
+                    rows: {}
+                    name: lctrl
+                lwin:
+                    key:
+                        x: 4.38cx
+                    rows: {}
+                    name: lwin
+                lalt:
+                    key:
+                        x: 5.63cx
+                    rows: {}
+                    name: lalt
+                fn:
+                    key:
+                        x: 6.88cx
+                    rows: {}
+                    name: fn
+                lspace:
+                    key:
+                        x: 8.63cx
+                    rows: {}
+                    name: lspace
+            rows:
+                only: {}
+            name: left_mod_row
+        col:
+            key:
+                x: 5.63cx
+            rows: {}
+            name: lalt
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_mod_row_fn_only:
+    x: 76.2
+    'y': -109.5375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: fn_only
+        name: left_mod_row_fn_only
+        x: 6.88cx
+        zone:
+            columns:
+                m5:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: m5
+                lctrl:
+                    key:
+                        x: 3.13cx
+                    rows: {}
+                    name: lctrl
+                lwin:
+                    key:
+                        x: 4.38cx
+                    rows: {}
+                    name: lwin
+                lalt:
+                    key:
+                        x: 5.63cx
+                    rows: {}
+                    name: lalt
+                fn:
+                    key:
+                        x: 6.88cx
+                    rows: {}
+                    name: fn
+                lspace:
+                    key:
+                        x: 8.63cx
+                    rows: {}
+                    name: lspace
+            rows:
+                only: {}
+            name: left_mod_row
+        col:
+            key:
+                x: 6.88cx
+            rows: {}
+            name: fn
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+left_mod_row_lspace_only:
+    x: 95.25
+    'y': -109.5375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: lspace_only
+        name: left_mod_row_lspace_only
+        x: 8.63cx
+        zone:
+            columns:
+                m5:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: m5
+                lctrl:
+                    key:
+                        x: 3.13cx
+                    rows: {}
+                    name: lctrl
+                lwin:
+                    key:
+                        x: 4.38cx
+                    rows: {}
+                    name: lwin
+                lalt:
+                    key:
+                        x: 5.63cx
+                    rows: {}
+                    name: lalt
+                fn:
+                    key:
+                        x: 6.88cx
+                    rows: {}
+                    name: fn
+                lspace:
+                    key:
+                        x: 8.63cx
+                    rows: {}
+                    name: lspace
+            rows:
+                only: {}
+            name: left_mod_row
+        col:
+            key:
+                x: 8.63cx
+            rows: {}
+            name: lspace
+        row: only
+        bind:
+            - 0
+            - 0
+            - 0
+            - 10
+right_fn_row_f7_only:
+    x: 23.8125
+    'y': 0
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: f7_only
+        name: right_fn_row_f7_only
+        x: 0
+        zone:
+            columns:
+                f7:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: f7
+                f8:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: f8
+                f9:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: f9
+                f10:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: f10
+                f11:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: f11
+                f12:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: f12
+                ins:
+                    key:
+                        x: 6cx
+                    rows: {}
+                    name: ins
+                del:
+                    key:
+                        x: 7cx
+                    rows: {}
+                    name: del
+            rows:
+                only: {}
+            name: right_fn_row
+        col:
+            key:
+                x: 0
+            rows: {}
+            name: f7
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 0
+right_fn_row_f8_only:
+    x: 42.8625
+    'y': 0
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: f8_only
+        name: right_fn_row_f8_only
+        x: cx
+        zone:
+            columns:
+                f7:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: f7
+                f8:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: f8
+                f9:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: f9
+                f10:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: f10
+                f11:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: f11
+                f12:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: f12
+                ins:
+                    key:
+                        x: 6cx
+                    rows: {}
+                    name: ins
+                del:
+                    key:
+                        x: 7cx
+                    rows: {}
+                    name: del
+            rows:
+                only: {}
+            name: right_fn_row
+        col:
+            key:
+                x: cx
+            rows: {}
+            name: f8
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_fn_row_f9_only:
+    x: 61.9125
+    'y': 0
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: f9_only
+        name: right_fn_row_f9_only
+        x: 2cx
+        zone:
+            columns:
+                f7:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: f7
+                f8:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: f8
+                f9:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: f9
+                f10:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: f10
+                f11:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: f11
+                f12:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: f12
+                ins:
+                    key:
+                        x: 6cx
+                    rows: {}
+                    name: ins
+                del:
+                    key:
+                        x: 7cx
+                    rows: {}
+                    name: del
+            rows:
+                only: {}
+            name: right_fn_row
+        col:
+            key:
+                x: 2cx
+            rows: {}
+            name: f9
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_fn_row_f10_only:
+    x: 80.9625
+    'y': 0
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: f10_only
+        name: right_fn_row_f10_only
+        x: 3cx
+        zone:
+            columns:
+                f7:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: f7
+                f8:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: f8
+                f9:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: f9
+                f10:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: f10
+                f11:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: f11
+                f12:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: f12
+                ins:
+                    key:
+                        x: 6cx
+                    rows: {}
+                    name: ins
+                del:
+                    key:
+                        x: 7cx
+                    rows: {}
+                    name: del
+            rows:
+                only: {}
+            name: right_fn_row
+        col:
+            key:
+                x: 3cx
+            rows: {}
+            name: f10
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_fn_row_f11_only:
+    x: 100.0125
+    'y': 0
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: f11_only
+        name: right_fn_row_f11_only
+        x: 4cx
+        zone:
+            columns:
+                f7:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: f7
+                f8:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: f8
+                f9:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: f9
+                f10:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: f10
+                f11:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: f11
+                f12:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: f12
+                ins:
+                    key:
+                        x: 6cx
+                    rows: {}
+                    name: ins
+                del:
+                    key:
+                        x: 7cx
+                    rows: {}
+                    name: del
+            rows:
+                only: {}
+            name: right_fn_row
+        col:
+            key:
+                x: 4cx
+            rows: {}
+            name: f11
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_fn_row_f12_only:
+    x: 119.0625
+    'y': 0
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: f12_only
+        name: right_fn_row_f12_only
+        x: 5cx
+        zone:
+            columns:
+                f7:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: f7
+                f8:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: f8
+                f9:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: f9
+                f10:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: f10
+                f11:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: f11
+                f12:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: f12
+                ins:
+                    key:
+                        x: 6cx
+                    rows: {}
+                    name: ins
+                del:
+                    key:
+                        x: 7cx
+                    rows: {}
+                    name: del
+            rows:
+                only: {}
+            name: right_fn_row
+        col:
+            key:
+                x: 5cx
+            rows: {}
+            name: f12
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_fn_row_ins_only:
+    x: 138.1125
+    'y': 0
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: ins_only
+        name: right_fn_row_ins_only
+        x: 6cx
+        zone:
+            columns:
+                f7:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: f7
+                f8:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: f8
+                f9:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: f9
+                f10:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: f10
+                f11:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: f11
+                f12:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: f12
+                ins:
+                    key:
+                        x: 6cx
+                    rows: {}
+                    name: ins
+                del:
+                    key:
+                        x: 7cx
+                    rows: {}
+                    name: del
+            rows:
+                only: {}
+            name: right_fn_row
+        col:
+            key:
+                x: 6cx
+            rows: {}
+            name: ins
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_fn_row_del_only:
+    x: 157.1625
+    'y': 0
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: del_only
+        name: right_fn_row_del_only
+        x: 7cx
+        zone:
+            columns:
+                f7:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: f7
+                f8:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: f8
+                f9:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: f9
+                f10:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: f10
+                f11:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: f11
+                f12:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: f12
+                ins:
+                    key:
+                        x: 6cx
+                    rows: {}
+                    name: ins
+                del:
+                    key:
+                        x: 7cx
+                    rows: {}
+                    name: del
+            rows:
+                only: {}
+            name: right_fn_row
+        col:
+            key:
+                x: 7cx
+            rows: {}
+            name: del
+        row: only
+        bind:
+            - 0
+            - 0
+            - 0
+            - 10
+right_num_row_n7_only:
+    x: 23.8125
+    'y': -33.3375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: n7_only
+        name: right_num_row_n7_only
+        x: 0
+        zone:
+            columns:
+                n7:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: n7
+                n8:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: n8
+                n9:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: n9
+                n0:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: n0
+                minus:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: minus
+                equal:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: equal
+                bspace:
+                    key:
+                        x: 6.5cx
+                    rows: {}
+                    name: bspace
+                pgup:
+                    key:
+                        x: 8.25cx
+                    rows: {}
+                    name: pgup
+            rows:
+                only: {}
+            name: right_num_row
+        col:
+            key:
+                x: 0
+            rows: {}
+            name: n7
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 0
+right_num_row_n8_only:
+    x: 42.8625
+    'y': -33.3375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: n8_only
+        name: right_num_row_n8_only
+        x: cx
+        zone:
+            columns:
+                n7:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: n7
+                n8:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: n8
+                n9:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: n9
+                n0:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: n0
+                minus:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: minus
+                equal:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: equal
+                bspace:
+                    key:
+                        x: 6.5cx
+                    rows: {}
+                    name: bspace
+                pgup:
+                    key:
+                        x: 8.25cx
+                    rows: {}
+                    name: pgup
+            rows:
+                only: {}
+            name: right_num_row
+        col:
+            key:
+                x: cx
+            rows: {}
+            name: n8
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_num_row_n9_only:
+    x: 61.9125
+    'y': -33.3375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: n9_only
+        name: right_num_row_n9_only
+        x: 2cx
+        zone:
+            columns:
+                n7:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: n7
+                n8:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: n8
+                n9:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: n9
+                n0:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: n0
+                minus:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: minus
+                equal:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: equal
+                bspace:
+                    key:
+                        x: 6.5cx
+                    rows: {}
+                    name: bspace
+                pgup:
+                    key:
+                        x: 8.25cx
+                    rows: {}
+                    name: pgup
+            rows:
+                only: {}
+            name: right_num_row
+        col:
+            key:
+                x: 2cx
+            rows: {}
+            name: n9
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_num_row_n0_only:
+    x: 80.9625
+    'y': -33.3375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: n0_only
+        name: right_num_row_n0_only
+        x: 3cx
+        zone:
+            columns:
+                n7:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: n7
+                n8:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: n8
+                n9:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: n9
+                n0:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: n0
+                minus:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: minus
+                equal:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: equal
+                bspace:
+                    key:
+                        x: 6.5cx
+                    rows: {}
+                    name: bspace
+                pgup:
+                    key:
+                        x: 8.25cx
+                    rows: {}
+                    name: pgup
+            rows:
+                only: {}
+            name: right_num_row
+        col:
+            key:
+                x: 3cx
+            rows: {}
+            name: n0
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_num_row_minus_only:
+    x: 100.0125
+    'y': -33.3375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: minus_only
+        name: right_num_row_minus_only
+        x: 4cx
+        zone:
+            columns:
+                n7:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: n7
+                n8:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: n8
+                n9:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: n9
+                n0:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: n0
+                minus:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: minus
+                equal:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: equal
+                bspace:
+                    key:
+                        x: 6.5cx
+                    rows: {}
+                    name: bspace
+                pgup:
+                    key:
+                        x: 8.25cx
+                    rows: {}
+                    name: pgup
+            rows:
+                only: {}
+            name: right_num_row
+        col:
+            key:
+                x: 4cx
+            rows: {}
+            name: minus
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_num_row_equal_only:
+    x: 119.0625
+    'y': -33.3375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: equal_only
+        name: right_num_row_equal_only
+        x: 5cx
+        zone:
+            columns:
+                n7:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: n7
+                n8:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: n8
+                n9:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: n9
+                n0:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: n0
+                minus:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: minus
+                equal:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: equal
+                bspace:
+                    key:
+                        x: 6.5cx
+                    rows: {}
+                    name: bspace
+                pgup:
+                    key:
+                        x: 8.25cx
+                    rows: {}
+                    name: pgup
+            rows:
+                only: {}
+            name: right_num_row
+        col:
+            key:
+                x: 5cx
+            rows: {}
+            name: equal
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_num_row_bspace_only:
+    x: 138.1125
+    'y': -33.3375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: bspace_only
+        name: right_num_row_bspace_only
+        x: 6.5cx
+        zone:
+            columns:
+                n7:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: n7
+                n8:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: n8
+                n9:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: n9
+                n0:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: n0
+                minus:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: minus
+                equal:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: equal
+                bspace:
+                    key:
+                        x: 6.5cx
+                    rows: {}
+                    name: bspace
+                pgup:
+                    key:
+                        x: 8.25cx
+                    rows: {}
+                    name: pgup
+            rows:
+                only: {}
+            name: right_num_row
+        col:
+            key:
+                x: 6.5cx
+            rows: {}
+            name: bspace
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_num_row_pgup_only:
+    x: 157.1625
+    'y': -33.3375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: pgup_only
+        name: right_num_row_pgup_only
+        x: 8.25cx
+        zone:
+            columns:
+                n7:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: n7
+                n8:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: n8
+                n9:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: n9
+                n0:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: n0
+                minus:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: minus
+                equal:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: equal
+                bspace:
+                    key:
+                        x: 6.5cx
+                    rows: {}
+                    name: bspace
+                pgup:
+                    key:
+                        x: 8.25cx
+                    rows: {}
+                    name: pgup
+            rows:
+                only: {}
+            name: right_num_row
+        col:
+            key:
+                x: 8.25cx
+            rows: {}
+            name: pgup
+        row: only
+        bind:
+            - 0
+            - 0
+            - 0
+            - 10
+right_top_row_y_only:
+    x: 14.2875
+    'y': -52.3875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: y_only
+        name: right_top_row_y_only
+        x: 0
+        zone:
+            columns:
+                'y':
+                    key:
+                        x: 0
+                    rows: {}
+                    name: 'y'
+                u:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: u
+                i:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: i
+                o:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: o
+                p:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: p
+                lbrace:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: lbrace
+                rbrace:
+                    key:
+                        x: 6cx
+                    rows: {}
+                    name: rbrace
+                bslash:
+                    key:
+                        x: 7.25cx
+                    rows: {}
+                    name: bslash
+                pgdn:
+                    key:
+                        x: 8.75cx
+                    rows: {}
+                    name: pgdn
+            rows:
+                only: {}
+            name: right_top_row
+        col:
+            key:
+                x: 0
+            rows: {}
+            name: 'y'
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 0
+right_top_row_u_only:
+    x: 33.3375
+    'y': -52.3875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: u_only
+        name: right_top_row_u_only
+        x: cx
+        zone:
+            columns:
+                'y':
+                    key:
+                        x: 0
+                    rows: {}
+                    name: 'y'
+                u:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: u
+                i:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: i
+                o:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: o
+                p:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: p
+                lbrace:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: lbrace
+                rbrace:
+                    key:
+                        x: 6cx
+                    rows: {}
+                    name: rbrace
+                bslash:
+                    key:
+                        x: 7.25cx
+                    rows: {}
+                    name: bslash
+                pgdn:
+                    key:
+                        x: 8.75cx
+                    rows: {}
+                    name: pgdn
+            rows:
+                only: {}
+            name: right_top_row
+        col:
+            key:
+                x: cx
+            rows: {}
+            name: u
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_top_row_i_only:
+    x: 52.3875
+    'y': -52.3875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: i_only
+        name: right_top_row_i_only
+        x: 2cx
+        zone:
+            columns:
+                'y':
+                    key:
+                        x: 0
+                    rows: {}
+                    name: 'y'
+                u:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: u
+                i:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: i
+                o:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: o
+                p:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: p
+                lbrace:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: lbrace
+                rbrace:
+                    key:
+                        x: 6cx
+                    rows: {}
+                    name: rbrace
+                bslash:
+                    key:
+                        x: 7.25cx
+                    rows: {}
+                    name: bslash
+                pgdn:
+                    key:
+                        x: 8.75cx
+                    rows: {}
+                    name: pgdn
+            rows:
+                only: {}
+            name: right_top_row
+        col:
+            key:
+                x: 2cx
+            rows: {}
+            name: i
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_top_row_o_only:
+    x: 71.4375
+    'y': -52.3875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: o_only
+        name: right_top_row_o_only
+        x: 3cx
+        zone:
+            columns:
+                'y':
+                    key:
+                        x: 0
+                    rows: {}
+                    name: 'y'
+                u:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: u
+                i:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: i
+                o:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: o
+                p:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: p
+                lbrace:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: lbrace
+                rbrace:
+                    key:
+                        x: 6cx
+                    rows: {}
+                    name: rbrace
+                bslash:
+                    key:
+                        x: 7.25cx
+                    rows: {}
+                    name: bslash
+                pgdn:
+                    key:
+                        x: 8.75cx
+                    rows: {}
+                    name: pgdn
+            rows:
+                only: {}
+            name: right_top_row
+        col:
+            key:
+                x: 3cx
+            rows: {}
+            name: o
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_top_row_p_only:
+    x: 90.4875
+    'y': -52.3875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: p_only
+        name: right_top_row_p_only
+        x: 4cx
+        zone:
+            columns:
+                'y':
+                    key:
+                        x: 0
+                    rows: {}
+                    name: 'y'
+                u:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: u
+                i:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: i
+                o:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: o
+                p:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: p
+                lbrace:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: lbrace
+                rbrace:
+                    key:
+                        x: 6cx
+                    rows: {}
+                    name: rbrace
+                bslash:
+                    key:
+                        x: 7.25cx
+                    rows: {}
+                    name: bslash
+                pgdn:
+                    key:
+                        x: 8.75cx
+                    rows: {}
+                    name: pgdn
+            rows:
+                only: {}
+            name: right_top_row
+        col:
+            key:
+                x: 4cx
+            rows: {}
+            name: p
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_top_row_lbrace_only:
+    x: 109.5375
+    'y': -52.3875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: lbrace_only
+        name: right_top_row_lbrace_only
+        x: 5cx
+        zone:
+            columns:
+                'y':
+                    key:
+                        x: 0
+                    rows: {}
+                    name: 'y'
+                u:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: u
+                i:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: i
+                o:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: o
+                p:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: p
+                lbrace:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: lbrace
+                rbrace:
+                    key:
+                        x: 6cx
+                    rows: {}
+                    name: rbrace
+                bslash:
+                    key:
+                        x: 7.25cx
+                    rows: {}
+                    name: bslash
+                pgdn:
+                    key:
+                        x: 8.75cx
+                    rows: {}
+                    name: pgdn
+            rows:
+                only: {}
+            name: right_top_row
+        col:
+            key:
+                x: 5cx
+            rows: {}
+            name: lbrace
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_top_row_rbrace_only:
+    x: 128.5875
+    'y': -52.3875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: rbrace_only
+        name: right_top_row_rbrace_only
+        x: 6cx
+        zone:
+            columns:
+                'y':
+                    key:
+                        x: 0
+                    rows: {}
+                    name: 'y'
+                u:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: u
+                i:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: i
+                o:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: o
+                p:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: p
+                lbrace:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: lbrace
+                rbrace:
+                    key:
+                        x: 6cx
+                    rows: {}
+                    name: rbrace
+                bslash:
+                    key:
+                        x: 7.25cx
+                    rows: {}
+                    name: bslash
+                pgdn:
+                    key:
+                        x: 8.75cx
+                    rows: {}
+                    name: pgdn
+            rows:
+                only: {}
+            name: right_top_row
+        col:
+            key:
+                x: 6cx
+            rows: {}
+            name: rbrace
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_top_row_bslash_only:
+    x: 147.6375
+    'y': -52.3875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: bslash_only
+        name: right_top_row_bslash_only
+        x: 7.25cx
+        zone:
+            columns:
+                'y':
+                    key:
+                        x: 0
+                    rows: {}
+                    name: 'y'
+                u:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: u
+                i:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: i
+                o:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: o
+                p:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: p
+                lbrace:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: lbrace
+                rbrace:
+                    key:
+                        x: 6cx
+                    rows: {}
+                    name: rbrace
+                bslash:
+                    key:
+                        x: 7.25cx
+                    rows: {}
+                    name: bslash
+                pgdn:
+                    key:
+                        x: 8.75cx
+                    rows: {}
+                    name: pgdn
+            rows:
+                only: {}
+            name: right_top_row
+        col:
+            key:
+                x: 7.25cx
+            rows: {}
+            name: bslash
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_top_row_pgdn_only:
+    x: 166.6875
+    'y': -52.3875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: pgdn_only
+        name: right_top_row_pgdn_only
+        x: 8.75cx
+        zone:
+            columns:
+                'y':
+                    key:
+                        x: 0
+                    rows: {}
+                    name: 'y'
+                u:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: u
+                i:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: i
+                o:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: o
+                p:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: p
+                lbrace:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: lbrace
+                rbrace:
+                    key:
+                        x: 6cx
+                    rows: {}
+                    name: rbrace
+                bslash:
+                    key:
+                        x: 7.25cx
+                    rows: {}
+                    name: bslash
+                pgdn:
+                    key:
+                        x: 8.75cx
+                    rows: {}
+                    name: pgdn
+            rows:
+                only: {}
+            name: right_top_row
+        col:
+            key:
+                x: 8.75cx
+            rows: {}
+            name: pgdn
+        row: only
+        bind:
+            - 0
+            - 0
+            - 0
+            - 10
+right_home_row_h_only:
+    x: 9.525
+    'y': -71.4375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: h_only
+        name: right_home_row_h_only
+        x: 0
+        zone:
+            columns:
+                h:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: h
+                j:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: j
+                k:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: k
+                l:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: l
+                semi:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: semi
+                quote:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: quote
+                enter:
+                    key:
+                        x: 6.63cx
+                    rows: {}
+                    name: enter
+                home:
+                    key:
+                        x: 8.5cx
+                    rows: {}
+                    name: home
+            rows:
+                only: {}
+            name: right_home_row
+        col:
+            key:
+                x: 0
+            rows: {}
+            name: h
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 0
+right_home_row_j_only:
+    x: 28.575000000000003
+    'y': -71.4375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: j_only
+        name: right_home_row_j_only
+        x: cx
+        zone:
+            columns:
+                h:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: h
+                j:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: j
+                k:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: k
+                l:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: l
+                semi:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: semi
+                quote:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: quote
+                enter:
+                    key:
+                        x: 6.63cx
+                    rows: {}
+                    name: enter
+                home:
+                    key:
+                        x: 8.5cx
+                    rows: {}
+                    name: home
+            rows:
+                only: {}
+            name: right_home_row
+        col:
+            key:
+                x: cx
+            rows: {}
+            name: j
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_home_row_k_only:
+    x: 47.625
+    'y': -71.4375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: k_only
+        name: right_home_row_k_only
+        x: 2cx
+        zone:
+            columns:
+                h:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: h
+                j:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: j
+                k:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: k
+                l:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: l
+                semi:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: semi
+                quote:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: quote
+                enter:
+                    key:
+                        x: 6.63cx
+                    rows: {}
+                    name: enter
+                home:
+                    key:
+                        x: 8.5cx
+                    rows: {}
+                    name: home
+            rows:
+                only: {}
+            name: right_home_row
+        col:
+            key:
+                x: 2cx
+            rows: {}
+            name: k
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_home_row_l_only:
+    x: 66.675
+    'y': -71.4375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: l_only
+        name: right_home_row_l_only
+        x: 3cx
+        zone:
+            columns:
+                h:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: h
+                j:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: j
+                k:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: k
+                l:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: l
+                semi:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: semi
+                quote:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: quote
+                enter:
+                    key:
+                        x: 6.63cx
+                    rows: {}
+                    name: enter
+                home:
+                    key:
+                        x: 8.5cx
+                    rows: {}
+                    name: home
+            rows:
+                only: {}
+            name: right_home_row
+        col:
+            key:
+                x: 3cx
+            rows: {}
+            name: l
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_home_row_semi_only:
+    x: 85.72500000000001
+    'y': -71.4375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: semi_only
+        name: right_home_row_semi_only
+        x: 4cx
+        zone:
+            columns:
+                h:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: h
+                j:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: j
+                k:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: k
+                l:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: l
+                semi:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: semi
+                quote:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: quote
+                enter:
+                    key:
+                        x: 6.63cx
+                    rows: {}
+                    name: enter
+                home:
+                    key:
+                        x: 8.5cx
+                    rows: {}
+                    name: home
+            rows:
+                only: {}
+            name: right_home_row
+        col:
+            key:
+                x: 4cx
+            rows: {}
+            name: semi
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_home_row_quote_only:
+    x: 104.775
+    'y': -71.4375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: quote_only
+        name: right_home_row_quote_only
+        x: 5cx
+        zone:
+            columns:
+                h:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: h
+                j:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: j
+                k:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: k
+                l:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: l
+                semi:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: semi
+                quote:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: quote
+                enter:
+                    key:
+                        x: 6.63cx
+                    rows: {}
+                    name: enter
+                home:
+                    key:
+                        x: 8.5cx
+                    rows: {}
+                    name: home
+            rows:
+                only: {}
+            name: right_home_row
+        col:
+            key:
+                x: 5cx
+            rows: {}
+            name: quote
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_home_row_enter_only:
+    x: 123.825
+    'y': -71.4375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: enter_only
+        name: right_home_row_enter_only
+        x: 6.63cx
+        zone:
+            columns:
+                h:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: h
+                j:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: j
+                k:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: k
+                l:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: l
+                semi:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: semi
+                quote:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: quote
+                enter:
+                    key:
+                        x: 6.63cx
+                    rows: {}
+                    name: enter
+                home:
+                    key:
+                        x: 8.5cx
+                    rows: {}
+                    name: home
+            rows:
+                only: {}
+            name: right_home_row
+        col:
+            key:
+                x: 6.63cx
+            rows: {}
+            name: enter
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_home_row_home_only:
+    x: 142.875
+    'y': -71.4375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: home_only
+        name: right_home_row_home_only
+        x: 8.5cx
+        zone:
+            columns:
+                h:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: h
+                j:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: j
+                k:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: k
+                l:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: l
+                semi:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: semi
+                quote:
+                    key:
+                        x: 5cx
+                    rows: {}
+                    name: quote
+                enter:
+                    key:
+                        x: 6.63cx
+                    rows: {}
+                    name: enter
+                home:
+                    key:
+                        x: 8.5cx
+                    rows: {}
+                    name: home
+            rows:
+                only: {}
+            name: right_home_row
+        col:
+            key:
+                x: 8.5cx
+            rows: {}
+            name: home
+        row: only
+        bind:
+            - 0
+            - 0
+            - 0
+            - 10
+right_bot_row_n_only:
+    x: 0
+    'y': -90.4875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: n_only
+        name: right_bot_row_n_only
+        x: 0
+        zone:
+            columns:
+                'n':
+                    key:
+                        x: 0
+                    rows: {}
+                    name: 'n'
+                m:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: m
+                comma:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: comma
+                dot:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: dot
+                slash:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: slash
+                rshift:
+                    key:
+                        x: 5.25cx
+                    rows: {}
+                    name: rshift
+                up:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: up
+            rows:
+                only: {}
+            name: right_bot_row
+        col:
+            key:
+                x: 0
+            rows: {}
+            name: 'n'
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 0
+right_bot_row_m_only:
+    x: 19.05
+    'y': -90.4875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: m_only
+        name: right_bot_row_m_only
+        x: cx
+        zone:
+            columns:
+                'n':
+                    key:
+                        x: 0
+                    rows: {}
+                    name: 'n'
+                m:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: m
+                comma:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: comma
+                dot:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: dot
+                slash:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: slash
+                rshift:
+                    key:
+                        x: 5.25cx
+                    rows: {}
+                    name: rshift
+                up:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: up
+            rows:
+                only: {}
+            name: right_bot_row
+        col:
+            key:
+                x: cx
+            rows: {}
+            name: m
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_bot_row_comma_only:
+    x: 38.1
+    'y': -90.4875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: comma_only
+        name: right_bot_row_comma_only
+        x: 2cx
+        zone:
+            columns:
+                'n':
+                    key:
+                        x: 0
+                    rows: {}
+                    name: 'n'
+                m:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: m
+                comma:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: comma
+                dot:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: dot
+                slash:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: slash
+                rshift:
+                    key:
+                        x: 5.25cx
+                    rows: {}
+                    name: rshift
+                up:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: up
+            rows:
+                only: {}
+            name: right_bot_row
+        col:
+            key:
+                x: 2cx
+            rows: {}
+            name: comma
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_bot_row_dot_only:
+    x: 57.15
+    'y': -90.4875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: dot_only
+        name: right_bot_row_dot_only
+        x: 3cx
+        zone:
+            columns:
+                'n':
+                    key:
+                        x: 0
+                    rows: {}
+                    name: 'n'
+                m:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: m
+                comma:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: comma
+                dot:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: dot
+                slash:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: slash
+                rshift:
+                    key:
+                        x: 5.25cx
+                    rows: {}
+                    name: rshift
+                up:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: up
+            rows:
+                only: {}
+            name: right_bot_row
+        col:
+            key:
+                x: 3cx
+            rows: {}
+            name: dot
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_bot_row_slash_only:
+    x: 76.2
+    'y': -90.4875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: slash_only
+        name: right_bot_row_slash_only
+        x: 4cx
+        zone:
+            columns:
+                'n':
+                    key:
+                        x: 0
+                    rows: {}
+                    name: 'n'
+                m:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: m
+                comma:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: comma
+                dot:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: dot
+                slash:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: slash
+                rshift:
+                    key:
+                        x: 5.25cx
+                    rows: {}
+                    name: rshift
+                up:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: up
+            rows:
+                only: {}
+            name: right_bot_row
+        col:
+            key:
+                x: 4cx
+            rows: {}
+            name: slash
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_bot_row_rshift_only:
+    x: 95.25
+    'y': -90.4875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: rshift_only
+        name: right_bot_row_rshift_only
+        x: 5.25cx
+        zone:
+            columns:
+                'n':
+                    key:
+                        x: 0
+                    rows: {}
+                    name: 'n'
+                m:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: m
+                comma:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: comma
+                dot:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: dot
+                slash:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: slash
+                rshift:
+                    key:
+                        x: 5.25cx
+                    rows: {}
+                    name: rshift
+                up:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: up
+            rows:
+                only: {}
+            name: right_bot_row
+        col:
+            key:
+                x: 5.25cx
+            rows: {}
+            name: rshift
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_bot_row_up_only:
+    x: 114.3
+    'y': -90.4875
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: up_only
+        name: right_bot_row_up_only
+        x: 6.75cx
+        zone:
+            columns:
+                'n':
+                    key:
+                        x: 0
+                    rows: {}
+                    name: 'n'
+                m:
+                    key:
+                        x: cx
+                    rows: {}
+                    name: m
+                comma:
+                    key:
+                        x: 2cx
+                    rows: {}
+                    name: comma
+                dot:
+                    key:
+                        x: 3cx
+                    rows: {}
+                    name: dot
+                slash:
+                    key:
+                        x: 4cx
+                    rows: {}
+                    name: slash
+                rshift:
+                    key:
+                        x: 5.25cx
+                    rows: {}
+                    name: rshift
+                up:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: up
+            rows:
+                only: {}
+            name: right_bot_row
+        col:
+            key:
+                x: 6.75cx
+            rows: {}
+            name: up
+        row: only
+        bind:
+            - 0
+            - 0
+            - 0
+            - 10
+right_mod_row_rspace_only:
+    x: 0
+    'y': -109.5375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: rspace_only
+        name: right_mod_row_rspace_only
+        x: 0
+        zone:
+            columns:
+                rspace:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: rspace
+                rwin:
+                    key:
+                        x: 2.5cx
+                    rows: {}
+                    name: rwin
+                menu:
+                    key:
+                        x: 3.5cx
+                    rows: {}
+                    name: menu
+                rctrl:
+                    key:
+                        x: 4.5cx
+                    rows: {}
+                    name: rctrl
+                left:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: left
+                down:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: down
+                right:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: right
+            rows:
+                only: {}
+            name: right_mod_row
+        col:
+            key:
+                x: 0
+            rows: {}
+            name: rspace
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 0
+right_mod_row_rwin_only:
+    x: 19.05
+    'y': -109.5375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: rwin_only
+        name: right_mod_row_rwin_only
+        x: 2.5cx
+        zone:
+            columns:
+                rspace:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: rspace
+                rwin:
+                    key:
+                        x: 2.5cx
+                    rows: {}
+                    name: rwin
+                menu:
+                    key:
+                        x: 3.5cx
+                    rows: {}
+                    name: menu
+                rctrl:
+                    key:
+                        x: 4.5cx
+                    rows: {}
+                    name: rctrl
+                left:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: left
+                down:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: down
+                right:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: right
+            rows:
+                only: {}
+            name: right_mod_row
+        col:
+            key:
+                x: 2.5cx
+            rows: {}
+            name: rwin
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_mod_row_menu_only:
+    x: 38.1
+    'y': -109.5375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: menu_only
+        name: right_mod_row_menu_only
+        x: 3.5cx
+        zone:
+            columns:
+                rspace:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: rspace
+                rwin:
+                    key:
+                        x: 2.5cx
+                    rows: {}
+                    name: rwin
+                menu:
+                    key:
+                        x: 3.5cx
+                    rows: {}
+                    name: menu
+                rctrl:
+                    key:
+                        x: 4.5cx
+                    rows: {}
+                    name: rctrl
+                left:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: left
+                down:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: down
+                right:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: right
+            rows:
+                only: {}
+            name: right_mod_row
+        col:
+            key:
+                x: 3.5cx
+            rows: {}
+            name: menu
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_mod_row_rctrl_only:
+    x: 57.15
+    'y': -109.5375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: rctrl_only
+        name: right_mod_row_rctrl_only
+        x: 4.5cx
+        zone:
+            columns:
+                rspace:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: rspace
+                rwin:
+                    key:
+                        x: 2.5cx
+                    rows: {}
+                    name: rwin
+                menu:
+                    key:
+                        x: 3.5cx
+                    rows: {}
+                    name: menu
+                rctrl:
+                    key:
+                        x: 4.5cx
+                    rows: {}
+                    name: rctrl
+                left:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: left
+                down:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: down
+                right:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: right
+            rows:
+                only: {}
+            name: right_mod_row
+        col:
+            key:
+                x: 4.5cx
+            rows: {}
+            name: rctrl
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_mod_row_left_only:
+    x: 76.2
+    'y': -109.5375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: left_only
+        name: right_mod_row_left_only
+        x: 5.75cx
+        zone:
+            columns:
+                rspace:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: rspace
+                rwin:
+                    key:
+                        x: 2.5cx
+                    rows: {}
+                    name: rwin
+                menu:
+                    key:
+                        x: 3.5cx
+                    rows: {}
+                    name: menu
+                rctrl:
+                    key:
+                        x: 4.5cx
+                    rows: {}
+                    name: rctrl
+                left:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: left
+                down:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: down
+                right:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: right
+            rows:
+                only: {}
+            name: right_mod_row
+        col:
+            key:
+                x: 5.75cx
+            rows: {}
+            name: left
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_mod_row_down_only:
+    x: 95.25
+    'y': -109.5375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: down_only
+        name: right_mod_row_down_only
+        x: 6.75cx
+        zone:
+            columns:
+                rspace:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: rspace
+                rwin:
+                    key:
+                        x: 2.5cx
+                    rows: {}
+                    name: rwin
+                menu:
+                    key:
+                        x: 3.5cx
+                    rows: {}
+                    name: menu
+                rctrl:
+                    key:
+                        x: 4.5cx
+                    rows: {}
+                    name: rctrl
+                left:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: left
+                down:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: down
+                right:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: right
+            rows:
+                only: {}
+            name: right_mod_row
+        col:
+            key:
+                x: 6.75cx
+            rows: {}
+            name: down
+        row: only
+        bind:
+            - 0
+            - 10
+            - 0
+            - 10
+right_mod_row_right_only:
+    x: 114.3
+    'y': -109.5375
+    r: 0
+    meta:
+        stagger: 0
+        spread: 19.05
+        splay: 0
+        origin:
+            - 0
+            - 0
+        orient: 0
+        shift:
+            - 0
+            - 0
+        rotate: 0
+        adjust: {}
+        width: 18.05
+        height: 18.05
+        padding: 19.05
+        autobind: 10
+        skip: false
+        asym: both
+        colrow: right_only
+        name: right_mod_row_right_only
+        x: 7.75cx
+        zone:
+            columns:
+                rspace:
+                    key:
+                        x: 0
+                    rows: {}
+                    name: rspace
+                rwin:
+                    key:
+                        x: 2.5cx
+                    rows: {}
+                    name: rwin
+                menu:
+                    key:
+                        x: 3.5cx
+                    rows: {}
+                    name: menu
+                rctrl:
+                    key:
+                        x: 4.5cx
+                    rows: {}
+                    name: rctrl
+                left:
+                    key:
+                        x: 5.75cx
+                    rows: {}
+                    name: left
+                down:
+                    key:
+                        x: 6.75cx
+                    rows: {}
+                    name: down
+                right:
+                    key:
+                        x: 7.75cx
+                    rows: {}
+                    name: right
+            rows:
+                only: {}
+            name: right_mod_row
+        col:
+            key:
+                x: 7.75cx
+            rows: {}
+            name: right
+        row: only
+        bind:
+            - 0
+            - 0
+            - 0
+            - 10

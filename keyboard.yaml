@@ -1,0 +1,203 @@
+units:
+  u: 19.05
+  cx: u
+  cy: u
+
+points:
+  zones:
+    left_fn_row:
+      anchor:
+        shift: [23.8125, 0]
+      columns:
+        esc:    { key: { x: 1.75cx } }
+        f1:     { key: { x: 2.75cx } }
+        f2:     { key: { x: 3.75cx } }
+        f3:     { key: { x: 4.75cx } }
+        f4:     { key: { x: 5.75cx } }
+        f5:     { key: { x: 6.75cx } }
+        f6:     { key: { x: 7.75cx } }
+      rows:
+        only: {}
+
+    left_num_row:
+      anchor:
+        shift: [23.8125, -1.75cy]
+      columns:
+        m1:     { key: { x: -23.8125 } }
+        grave:  { key: { x: 1.75cx } }
+        n1:     { key: { x: 2.75cx } }
+        n2:     { key: { x: 3.75cx } }
+        n3:     { key: { x: 4.75cx } }
+        n4:     { key: { x: 5.75cx } }
+        n5:     { key: { x: 6.75cx } }
+        n6:     { key: { x: 7.75cx } }
+      rows:
+        only: {}
+
+    left_top_row:
+      anchor:
+        shift: [14.2875, -2.75cy]
+      columns:
+        m2:     { key: { x: -14.2875 } }
+        tab:    { key: { x: 2.5cx } }
+        q:      { key: { x: 3.75cx } }
+        w:      { key: { x: 4.75cx } }
+        e:      { key: { x: 5.75cx } }
+        r:      { key: { x: 6.75cx } }
+        t:      { key: { x: 7.75cx } }
+      rows:
+        only: {}
+
+    left_home_row:
+      anchor:
+        shift: [9.525, -3.75cy]
+      columns:
+        m3:     { key: { x: -9.525 } }
+        caps:   { key: { x: 2.88cx } }
+        a:      { key: { x: 4.25cx } }
+        s:      { key: { x: 5.25cx } }
+        d:      { key: { x: 6.25cx } }
+        f:      { key: { x: 7.25cx } }
+        g:      { key: { x: 8.25cx } }
+      rows:
+        only: {}
+
+    left_bot_row:
+      anchor:
+        shift: [0, -4.75cy]
+      columns:
+        m4:     { key: { x: 0 } }
+        lshift: { key: { x: 3.63cx } }
+        z:      { key: { x: 5.25cx } }
+        x:      { key: { x: 6.25cx } }
+        c:      { key: { x: 7.25cx } }
+        v:      { key: { x: 8.25cx } }
+        b:      { key: { x: 9.25cx } }
+      rows:
+        only: {}
+
+    left_mod_row:
+      anchor:
+        shift: [0, -5.75cy]
+      columns:
+        m5:     { key: { x: 0 } }
+        lctrl:  { key: { x: 3.13cx } }
+        lwin:   { key: { x: 4.38cx } }
+        lalt:   { key: { x: 5.63cx } }
+        fn:     { key: { x: 6.88cx } }
+        lspace: { key: { x: 8.63cx } }
+      rows:
+        only: {}
+
+    right_fn_row:
+      anchor:
+        shift: [23.8125, 0]
+      columns:
+        f7:     { key: { x: 0 } }
+        f8:     { key: { x: cx } }
+        f9:     { key: { x: 2cx } }
+        f10:    { key: { x: 3cx } }
+        f11:    { key: { x: 4cx } }
+        f12:    { key: { x: 5cx } }
+        ins:    { key: { x: 6cx } }
+        del:    { key: { x: 7cx } }
+      rows:
+        only: {}
+
+    right_num_row:
+      anchor:
+        shift: [23.8125, -1.75cy]
+      columns:
+        n7:     { key: { x: 0 } }
+        n8:     { key: { x: cx } }
+        n9:     { key: { x: 2cx } }
+        n0:     { key: { x: 3cx } }
+        minus:  { key: { x: 4cx } }
+        equal:  { key: { x: 5cx } }
+        bspace: { key: { x: 6.5cx } }
+        pgup:   { key: { x: 8.25cx } }
+      rows:
+        only: {}
+
+    right_top_row:
+      anchor:
+        shift: [14.2875, -2.75cy]
+      columns:
+        y:      { key: { x: 0 } }
+        u:      { key: { x: cx } }
+        i:      { key: { x: 2cx } }
+        o:      { key: { x: 3cx } }
+        p:      { key: { x: 4cx } }
+        lbrace: { key: { x: 5cx } }
+        rbrace: { key: { x: 6cx } }
+        bslash: { key: { x: 7.25cx } }
+        pgdn:   { key: { x: 8.75cx } }
+      rows:
+        only: {}
+
+    right_home_row:
+      anchor:
+        shift: [9.525, -3.75cy]
+      columns:
+        h:      { key: { x: 0 } }
+        j:      { key: { x: cx } }
+        k:      { key: { x: 2cx } }
+        l:      { key: { x: 3cx } }
+        semi:   { key: { x: 4cx } }
+        quote:  { key: { x: 5cx } }
+        enter:  { key: { x: 6.63cx } }
+        home:   { key: { x: 8.5cx } }
+      rows:
+        only: {}
+
+    right_bot_row:
+      anchor:
+        shift: [0, -4.75cy]
+      columns:
+        n:      { key: { x: 0 } }
+        m:      { key: { x: cx } }
+        comma:  { key: { x: 2cx } }
+        dot:    { key: { x: 3cx } }
+        slash:  { key: { x: 4cx } }
+        rshift: { key: { x: 5.25cx } }
+        up:     { key: { x: 6.75cx } }
+      rows:
+        only: {}
+
+    right_mod_row:
+      anchor:
+        shift: [0, -5.75cy]
+      columns:
+        rspace: { key: { x: 0 } }
+        rwin:   { key: { x: 2.5cx } }
+        menu:   { key: { x: 3.5cx } }
+        rctrl:  { key: { x: 4.5cx } }
+        left:   { key: { x: 5.75cx } }
+        down:   { key: { x: 6.75cx } }
+        right:  { key: { x: 7.75cx } }
+      rows:
+        only: {}
+
+pcbs:
+  left:
+    footprints:
+      choc_hotswap:
+        what: choc
+        where: /^left_/
+        params:
+          keycaps: true
+          reverse: false
+          hotswap: true
+          from: "{{col_net}}"
+          to: "{{row_net}}"
+  right:
+    footprints:
+      choc_hotswap:
+        what: choc
+        where: /^right_/
+        params:
+          keycaps: true
+          reverse: false
+          hotswap: true
+          from: "{{col_net}}"
+          to: "{{row_net}}"

@@ -1,0 +1,3303 @@
+models:
+    export:
+        models:
+            left_fn_row_esc_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 14.7875
+                            - 9.025
+                        end:
+                            - 32.8375
+                            - 9.025
+                    right:
+                        type: line
+                        origin:
+                            - 32.8375
+                            - 9.025
+                        end:
+                            - 32.8375
+                            - -9.025
+                    bottom:
+                        type: line
+                        origin:
+                            - 32.8375
+                            - -9.025
+                        end:
+                            - 14.7875
+                            - -9.025
+                    left:
+                        type: line
+                        origin:
+                            - 14.7875
+                            - -9.025
+                        end:
+                            - 14.7875
+                            - 9.025
+                origin:
+                    - 0
+                    - 0
+            left_fn_row_f1_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 33.8375
+                            - 9.025
+                        end:
+                            - 51.8875
+                            - 9.025
+                    right:
+                        type: line
+                        origin:
+                            - 51.8875
+                            - 9.025
+                        end:
+                            - 51.8875
+                            - -9.025
+                    bottom:
+                        type: line
+                        origin:
+                            - 51.8875
+                            - -9.025
+                        end:
+                            - 33.8375
+                            - -9.025
+                    left:
+                        type: line
+                        origin:
+                            - 33.8375
+                            - -9.025
+                        end:
+                            - 33.8375
+                            - 9.025
+                origin:
+                    - 0
+                    - 0
+            left_fn_row_f2_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 52.8875
+                            - 9.025
+                        end:
+                            - 70.9375
+                            - 9.025
+                    right:
+                        type: line
+                        origin:
+                            - 70.9375
+                            - 9.025
+                        end:
+                            - 70.9375
+                            - -9.025
+                    bottom:
+                        type: line
+                        origin:
+                            - 70.9375
+                            - -9.025
+                        end:
+                            - 52.8875
+                            - -9.025
+                    left:
+                        type: line
+                        origin:
+                            - 52.8875
+                            - -9.025
+                        end:
+                            - 52.8875
+                            - 9.025
+                origin:
+                    - 0
+                    - 0
+            left_fn_row_f3_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 71.9375
+                            - 9.025
+                        end:
+                            - 89.9875
+                            - 9.025
+                    right:
+                        type: line
+                        origin:
+                            - 89.9875
+                            - 9.025
+                        end:
+                            - 89.9875
+                            - -9.025
+                    bottom:
+                        type: line
+                        origin:
+                            - 89.9875
+                            - -9.025
+                        end:
+                            - 71.9375
+                            - -9.025
+                    left:
+                        type: line
+                        origin:
+                            - 71.9375
+                            - -9.025
+                        end:
+                            - 71.9375
+                            - 9.025
+                origin:
+                    - 0
+                    - 0
+            left_fn_row_f4_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 90.9875
+                            - 9.025
+                        end:
+                            - 109.0375
+                            - 9.025
+                    right:
+                        type: line
+                        origin:
+                            - 109.0375
+                            - 9.025
+                        end:
+                            - 109.0375
+                            - -9.025
+                    bottom:
+                        type: line
+                        origin:
+                            - 109.0375
+                            - -9.025
+                        end:
+                            - 90.9875
+                            - -9.025
+                    left:
+                        type: line
+                        origin:
+                            - 90.9875
+                            - -9.025
+                        end:
+                            - 90.9875
+                            - 9.025
+                origin:
+                    - 0
+                    - 0
+            left_fn_row_f5_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 110.0375
+                            - 9.025
+                        end:
+                            - 128.0875
+                            - 9.025
+                    right:
+                        type: line
+                        origin:
+                            - 128.0875
+                            - 9.025
+                        end:
+                            - 128.0875
+                            - -9.025
+                    bottom:
+                        type: line
+                        origin:
+                            - 128.0875
+                            - -9.025
+                        end:
+                            - 110.0375
+                            - -9.025
+                    left:
+                        type: line
+                        origin:
+                            - 110.0375
+                            - -9.025
+                        end:
+                            - 110.0375
+                            - 9.025
+                origin:
+                    - 0
+                    - 0
+            left_fn_row_f6_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 129.0875
+                            - 9.025
+                        end:
+                            - 147.13750000000002
+                            - 9.025
+                    right:
+                        type: line
+                        origin:
+                            - 147.13750000000002
+                            - 9.025
+                        end:
+                            - 147.13750000000002
+                            - -9.025
+                    bottom:
+                        type: line
+                        origin:
+                            - 147.13750000000002
+                            - -9.025
+                        end:
+                            - 129.0875
+                            - -9.025
+                    left:
+                        type: line
+                        origin:
+                            - 129.0875
+                            - -9.025
+                        end:
+                            - 129.0875
+                            - 9.025
+                origin:
+                    - 0
+                    - 0
+            left_num_row_m1_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 14.7875
+                            - -24.312499999999996
+                        end:
+                            - 32.8375
+                            - -24.312499999999996
+                    right:
+                        type: line
+                        origin:
+                            - 32.8375
+                            - -24.312499999999996
+                        end:
+                            - 32.8375
+                            - -42.3625
+                    bottom:
+                        type: line
+                        origin:
+                            - 32.8375
+                            - -42.3625
+                        end:
+                            - 14.7875
+                            - -42.3625
+                    left:
+                        type: line
+                        origin:
+                            - 14.7875
+                            - -42.3625
+                        end:
+                            - 14.7875
+                            - -24.312499999999996
+                origin:
+                    - 0
+                    - 0
+            left_num_row_grave_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 33.8375
+                            - -24.312499999999996
+                        end:
+                            - 51.8875
+                            - -24.312499999999996
+                    right:
+                        type: line
+                        origin:
+                            - 51.8875
+                            - -24.312499999999996
+                        end:
+                            - 51.8875
+                            - -42.3625
+                    bottom:
+                        type: line
+                        origin:
+                            - 51.8875
+                            - -42.3625
+                        end:
+                            - 33.8375
+                            - -42.3625
+                    left:
+                        type: line
+                        origin:
+                            - 33.8375
+                            - -42.3625
+                        end:
+                            - 33.8375
+                            - -24.312499999999996
+                origin:
+                    - 0
+                    - 0
+            left_num_row_n1_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 52.8875
+                            - -24.312499999999996
+                        end:
+                            - 70.9375
+                            - -24.312499999999996
+                    right:
+                        type: line
+                        origin:
+                            - 70.9375
+                            - -24.312499999999996
+                        end:
+                            - 70.9375
+                            - -42.3625
+                    bottom:
+                        type: line
+                        origin:
+                            - 70.9375
+                            - -42.3625
+                        end:
+                            - 52.8875
+                            - -42.3625
+                    left:
+                        type: line
+                        origin:
+                            - 52.8875
+                            - -42.3625
+                        end:
+                            - 52.8875
+                            - -24.312499999999996
+                origin:
+                    - 0
+                    - 0
+            left_num_row_n2_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 71.9375
+                            - -24.312499999999996
+                        end:
+                            - 89.9875
+                            - -24.312499999999996
+                    right:
+                        type: line
+                        origin:
+                            - 89.9875
+                            - -24.312499999999996
+                        end:
+                            - 89.9875
+                            - -42.3625
+                    bottom:
+                        type: line
+                        origin:
+                            - 89.9875
+                            - -42.3625
+                        end:
+                            - 71.9375
+                            - -42.3625
+                    left:
+                        type: line
+                        origin:
+                            - 71.9375
+                            - -42.3625
+                        end:
+                            - 71.9375
+                            - -24.312499999999996
+                origin:
+                    - 0
+                    - 0
+            left_num_row_n3_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 90.9875
+                            - -24.312499999999996
+                        end:
+                            - 109.0375
+                            - -24.312499999999996
+                    right:
+                        type: line
+                        origin:
+                            - 109.0375
+                            - -24.312499999999996
+                        end:
+                            - 109.0375
+                            - -42.3625
+                    bottom:
+                        type: line
+                        origin:
+                            - 109.0375
+                            - -42.3625
+                        end:
+                            - 90.9875
+                            - -42.3625
+                    left:
+                        type: line
+                        origin:
+                            - 90.9875
+                            - -42.3625
+                        end:
+                            - 90.9875
+                            - -24.312499999999996
+                origin:
+                    - 0
+                    - 0
+            left_num_row_n4_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 110.0375
+                            - -24.312499999999996
+                        end:
+                            - 128.0875
+                            - -24.312499999999996
+                    right:
+                        type: line
+                        origin:
+                            - 128.0875
+                            - -24.312499999999996
+                        end:
+                            - 128.0875
+                            - -42.3625
+                    bottom:
+                        type: line
+                        origin:
+                            - 128.0875
+                            - -42.3625
+                        end:
+                            - 110.0375
+                            - -42.3625
+                    left:
+                        type: line
+                        origin:
+                            - 110.0375
+                            - -42.3625
+                        end:
+                            - 110.0375
+                            - -24.312499999999996
+                origin:
+                    - 0
+                    - 0
+            left_num_row_n5_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 129.0875
+                            - -24.312499999999996
+                        end:
+                            - 147.13750000000002
+                            - -24.312499999999996
+                    right:
+                        type: line
+                        origin:
+                            - 147.13750000000002
+                            - -24.312499999999996
+                        end:
+                            - 147.13750000000002
+                            - -42.3625
+                    bottom:
+                        type: line
+                        origin:
+                            - 147.13750000000002
+                            - -42.3625
+                        end:
+                            - 129.0875
+                            - -42.3625
+                    left:
+                        type: line
+                        origin:
+                            - 129.0875
+                            - -42.3625
+                        end:
+                            - 129.0875
+                            - -24.312499999999996
+                origin:
+                    - 0
+                    - 0
+            left_num_row_n6_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 148.1375
+                            - -24.312499999999996
+                        end:
+                            - 166.1875
+                            - -24.312499999999996
+                    right:
+                        type: line
+                        origin:
+                            - 166.1875
+                            - -24.312499999999996
+                        end:
+                            - 166.1875
+                            - -42.3625
+                    bottom:
+                        type: line
+                        origin:
+                            - 166.1875
+                            - -42.3625
+                        end:
+                            - 148.1375
+                            - -42.3625
+                    left:
+                        type: line
+                        origin:
+                            - 148.1375
+                            - -42.3625
+                        end:
+                            - 148.1375
+                            - -24.312499999999996
+                origin:
+                    - 0
+                    - 0
+            left_top_row_m2_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 5.262499999999999
+                            - -43.3625
+                        end:
+                            - 23.3125
+                            - -43.3625
+                    right:
+                        type: line
+                        origin:
+                            - 23.3125
+                            - -43.3625
+                        end:
+                            - 23.3125
+                            - -61.4125
+                    bottom:
+                        type: line
+                        origin:
+                            - 23.3125
+                            - -61.4125
+                        end:
+                            - 5.262499999999999
+                            - -61.4125
+                    left:
+                        type: line
+                        origin:
+                            - 5.262499999999999
+                            - -61.4125
+                        end:
+                            - 5.262499999999999
+                            - -43.3625
+                origin:
+                    - 0
+                    - 0
+            left_top_row_tab_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 24.3125
+                            - -43.3625
+                        end:
+                            - 42.3625
+                            - -43.3625
+                    right:
+                        type: line
+                        origin:
+                            - 42.3625
+                            - -43.3625
+                        end:
+                            - 42.3625
+                            - -61.4125
+                    bottom:
+                        type: line
+                        origin:
+                            - 42.3625
+                            - -61.4125
+                        end:
+                            - 24.3125
+                            - -61.4125
+                    left:
+                        type: line
+                        origin:
+                            - 24.3125
+                            - -61.4125
+                        end:
+                            - 24.3125
+                            - -43.3625
+                origin:
+                    - 0
+                    - 0
+            left_top_row_q_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 43.362500000000004
+                            - -43.3625
+                        end:
+                            - 61.41250000000001
+                            - -43.3625
+                    right:
+                        type: line
+                        origin:
+                            - 61.41250000000001
+                            - -43.3625
+                        end:
+                            - 61.41250000000001
+                            - -61.4125
+                    bottom:
+                        type: line
+                        origin:
+                            - 61.41250000000001
+                            - -61.4125
+                        end:
+                            - 43.362500000000004
+                            - -61.4125
+                    left:
+                        type: line
+                        origin:
+                            - 43.362500000000004
+                            - -61.4125
+                        end:
+                            - 43.362500000000004
+                            - -43.3625
+                origin:
+                    - 0
+                    - 0
+            left_top_row_w_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 62.4125
+                            - -43.3625
+                        end:
+                            - 80.4625
+                            - -43.3625
+                    right:
+                        type: line
+                        origin:
+                            - 80.4625
+                            - -43.3625
+                        end:
+                            - 80.4625
+                            - -61.4125
+                    bottom:
+                        type: line
+                        origin:
+                            - 80.4625
+                            - -61.4125
+                        end:
+                            - 62.4125
+                            - -61.4125
+                    left:
+                        type: line
+                        origin:
+                            - 62.4125
+                            - -61.4125
+                        end:
+                            - 62.4125
+                            - -43.3625
+                origin:
+                    - 0
+                    - 0
+            left_top_row_e_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 81.46249999999999
+                            - -43.3625
+                        end:
+                            - 99.51249999999999
+                            - -43.3625
+                    right:
+                        type: line
+                        origin:
+                            - 99.51249999999999
+                            - -43.3625
+                        end:
+                            - 99.51249999999999
+                            - -61.4125
+                    bottom:
+                        type: line
+                        origin:
+                            - 99.51249999999999
+                            - -61.4125
+                        end:
+                            - 81.46249999999999
+                            - -61.4125
+                    left:
+                        type: line
+                        origin:
+                            - 81.46249999999999
+                            - -61.4125
+                        end:
+                            - 81.46249999999999
+                            - -43.3625
+                origin:
+                    - 0
+                    - 0
+            left_top_row_r_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 100.51249999999999
+                            - -43.3625
+                        end:
+                            - 118.56249999999999
+                            - -43.3625
+                    right:
+                        type: line
+                        origin:
+                            - 118.56249999999999
+                            - -43.3625
+                        end:
+                            - 118.56249999999999
+                            - -61.4125
+                    bottom:
+                        type: line
+                        origin:
+                            - 118.56249999999999
+                            - -61.4125
+                        end:
+                            - 100.51249999999999
+                            - -61.4125
+                    left:
+                        type: line
+                        origin:
+                            - 100.51249999999999
+                            - -61.4125
+                        end:
+                            - 100.51249999999999
+                            - -43.3625
+                origin:
+                    - 0
+                    - 0
+            left_top_row_t_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 119.5625
+                            - -43.3625
+                        end:
+                            - 137.6125
+                            - -43.3625
+                    right:
+                        type: line
+                        origin:
+                            - 137.6125
+                            - -43.3625
+                        end:
+                            - 137.6125
+                            - -61.4125
+                    bottom:
+                        type: line
+                        origin:
+                            - 137.6125
+                            - -61.4125
+                        end:
+                            - 119.5625
+                            - -61.4125
+                    left:
+                        type: line
+                        origin:
+                            - 119.5625
+                            - -61.4125
+                        end:
+                            - 119.5625
+                            - -43.3625
+                origin:
+                    - 0
+                    - 0
+            left_home_row_m3_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 0.5
+                            - -62.41250000000001
+                        end:
+                            - 18.55
+                            - -62.41250000000001
+                    right:
+                        type: line
+                        origin:
+                            - 18.55
+                            - -62.41250000000001
+                        end:
+                            - 18.55
+                            - -80.4625
+                    bottom:
+                        type: line
+                        origin:
+                            - 18.55
+                            - -80.4625
+                        end:
+                            - 0.5
+                            - -80.4625
+                    left:
+                        type: line
+                        origin:
+                            - 0.5
+                            - -80.4625
+                        end:
+                            - 0.5
+                            - -62.41250000000001
+                origin:
+                    - 0
+                    - 0
+            left_home_row_caps_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 19.550000000000004
+                            - -62.41250000000001
+                        end:
+                            - 37.60000000000001
+                            - -62.41250000000001
+                    right:
+                        type: line
+                        origin:
+                            - 37.60000000000001
+                            - -62.41250000000001
+                        end:
+                            - 37.60000000000001
+                            - -80.4625
+                    bottom:
+                        type: line
+                        origin:
+                            - 37.60000000000001
+                            - -80.4625
+                        end:
+                            - 19.550000000000004
+                            - -80.4625
+                    left:
+                        type: line
+                        origin:
+                            - 19.550000000000004
+                            - -80.4625
+                        end:
+                            - 19.550000000000004
+                            - -62.41250000000001
+                origin:
+                    - 0
+                    - 0
+            left_home_row_a_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 38.6
+                            - -62.41250000000001
+                        end:
+                            - 56.650000000000006
+                            - -62.41250000000001
+                    right:
+                        type: line
+                        origin:
+                            - 56.650000000000006
+                            - -62.41250000000001
+                        end:
+                            - 56.650000000000006
+                            - -80.4625
+                    bottom:
+                        type: line
+                        origin:
+                            - 56.650000000000006
+                            - -80.4625
+                        end:
+                            - 38.6
+                            - -80.4625
+                    left:
+                        type: line
+                        origin:
+                            - 38.6
+                            - -80.4625
+                        end:
+                            - 38.6
+                            - -62.41250000000001
+                origin:
+                    - 0
+                    - 0
+            left_home_row_s_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 57.65
+                            - -62.41250000000001
+                        end:
+                            - 75.7
+                            - -62.41250000000001
+                    right:
+                        type: line
+                        origin:
+                            - 75.7
+                            - -62.41250000000001
+                        end:
+                            - 75.7
+                            - -80.4625
+                    bottom:
+                        type: line
+                        origin:
+                            - 75.7
+                            - -80.4625
+                        end:
+                            - 57.65
+                            - -80.4625
+                    left:
+                        type: line
+                        origin:
+                            - 57.65
+                            - -80.4625
+                        end:
+                            - 57.65
+                            - -62.41250000000001
+                origin:
+                    - 0
+                    - 0
+            left_home_row_d_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 76.7
+                            - -62.41250000000001
+                        end:
+                            - 94.75
+                            - -62.41250000000001
+                    right:
+                        type: line
+                        origin:
+                            - 94.75
+                            - -62.41250000000001
+                        end:
+                            - 94.75
+                            - -80.4625
+                    bottom:
+                        type: line
+                        origin:
+                            - 94.75
+                            - -80.4625
+                        end:
+                            - 76.7
+                            - -80.4625
+                    left:
+                        type: line
+                        origin:
+                            - 76.7
+                            - -80.4625
+                        end:
+                            - 76.7
+                            - -62.41250000000001
+                origin:
+                    - 0
+                    - 0
+            left_home_row_f_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 95.75
+                            - -62.41250000000001
+                        end:
+                            - 113.8
+                            - -62.41250000000001
+                    right:
+                        type: line
+                        origin:
+                            - 113.8
+                            - -62.41250000000001
+                        end:
+                            - 113.8
+                            - -80.4625
+                    bottom:
+                        type: line
+                        origin:
+                            - 113.8
+                            - -80.4625
+                        end:
+                            - 95.75
+                            - -80.4625
+                    left:
+                        type: line
+                        origin:
+                            - 95.75
+                            - -80.4625
+                        end:
+                            - 95.75
+                            - -62.41250000000001
+                origin:
+                    - 0
+                    - 0
+            left_home_row_g_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 114.8
+                            - -62.41250000000001
+                        end:
+                            - 132.85
+                            - -62.41250000000001
+                    right:
+                        type: line
+                        origin:
+                            - 132.85
+                            - -62.41250000000001
+                        end:
+                            - 132.85
+                            - -80.4625
+                    bottom:
+                        type: line
+                        origin:
+                            - 132.85
+                            - -80.4625
+                        end:
+                            - 114.8
+                            - -80.4625
+                    left:
+                        type: line
+                        origin:
+                            - 114.8
+                            - -80.4625
+                        end:
+                            - 114.8
+                            - -62.41250000000001
+                origin:
+                    - 0
+                    - 0
+            left_bot_row_m4_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - -9.025
+                            - -81.4625
+                        end:
+                            - 9.025
+                            - -81.4625
+                    right:
+                        type: line
+                        origin:
+                            - 9.025
+                            - -81.4625
+                        end:
+                            - 9.025
+                            - -99.5125
+                    bottom:
+                        type: line
+                        origin:
+                            - 9.025
+                            - -99.5125
+                        end:
+                            - -9.025
+                            - -99.5125
+                    left:
+                        type: line
+                        origin:
+                            - -9.025
+                            - -99.5125
+                        end:
+                            - -9.025
+                            - -81.4625
+                origin:
+                    - 0
+                    - 0
+            left_bot_row_lshift_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 10.025
+                            - -81.4625
+                        end:
+                            - 28.075000000000003
+                            - -81.4625
+                    right:
+                        type: line
+                        origin:
+                            - 28.075000000000003
+                            - -81.4625
+                        end:
+                            - 28.075000000000003
+                            - -99.5125
+                    bottom:
+                        type: line
+                        origin:
+                            - 28.075000000000003
+                            - -99.5125
+                        end:
+                            - 10.025
+                            - -99.5125
+                    left:
+                        type: line
+                        origin:
+                            - 10.025
+                            - -99.5125
+                        end:
+                            - 10.025
+                            - -81.4625
+                origin:
+                    - 0
+                    - 0
+            left_bot_row_z_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 29.075000000000003
+                            - -81.4625
+                        end:
+                            - 47.125
+                            - -81.4625
+                    right:
+                        type: line
+                        origin:
+                            - 47.125
+                            - -81.4625
+                        end:
+                            - 47.125
+                            - -99.5125
+                    bottom:
+                        type: line
+                        origin:
+                            - 47.125
+                            - -99.5125
+                        end:
+                            - 29.075000000000003
+                            - -99.5125
+                    left:
+                        type: line
+                        origin:
+                            - 29.075000000000003
+                            - -99.5125
+                        end:
+                            - 29.075000000000003
+                            - -81.4625
+                origin:
+                    - 0
+                    - 0
+            left_bot_row_x_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 48.125
+                            - -81.4625
+                        end:
+                            - 66.175
+                            - -81.4625
+                    right:
+                        type: line
+                        origin:
+                            - 66.175
+                            - -81.4625
+                        end:
+                            - 66.175
+                            - -99.5125
+                    bottom:
+                        type: line
+                        origin:
+                            - 66.175
+                            - -99.5125
+                        end:
+                            - 48.125
+                            - -99.5125
+                    left:
+                        type: line
+                        origin:
+                            - 48.125
+                            - -99.5125
+                        end:
+                            - 48.125
+                            - -81.4625
+                origin:
+                    - 0
+                    - 0
+            left_bot_row_c_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 67.175
+                            - -81.4625
+                        end:
+                            - 85.225
+                            - -81.4625
+                    right:
+                        type: line
+                        origin:
+                            - 85.225
+                            - -81.4625
+                        end:
+                            - 85.225
+                            - -99.5125
+                    bottom:
+                        type: line
+                        origin:
+                            - 85.225
+                            - -99.5125
+                        end:
+                            - 67.175
+                            - -99.5125
+                    left:
+                        type: line
+                        origin:
+                            - 67.175
+                            - -99.5125
+                        end:
+                            - 67.175
+                            - -81.4625
+                origin:
+                    - 0
+                    - 0
+            left_bot_row_v_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 86.225
+                            - -81.4625
+                        end:
+                            - 104.27499999999999
+                            - -81.4625
+                    right:
+                        type: line
+                        origin:
+                            - 104.27499999999999
+                            - -81.4625
+                        end:
+                            - 104.27499999999999
+                            - -99.5125
+                    bottom:
+                        type: line
+                        origin:
+                            - 104.27499999999999
+                            - -99.5125
+                        end:
+                            - 86.225
+                            - -99.5125
+                    left:
+                        type: line
+                        origin:
+                            - 86.225
+                            - -99.5125
+                        end:
+                            - 86.225
+                            - -81.4625
+                origin:
+                    - 0
+                    - 0
+            left_bot_row_b_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 105.27499999999999
+                            - -81.4625
+                        end:
+                            - 123.32499999999999
+                            - -81.4625
+                    right:
+                        type: line
+                        origin:
+                            - 123.32499999999999
+                            - -81.4625
+                        end:
+                            - 123.32499999999999
+                            - -99.5125
+                    bottom:
+                        type: line
+                        origin:
+                            - 123.32499999999999
+                            - -99.5125
+                        end:
+                            - 105.27499999999999
+                            - -99.5125
+                    left:
+                        type: line
+                        origin:
+                            - 105.27499999999999
+                            - -99.5125
+                        end:
+                            - 105.27499999999999
+                            - -81.4625
+                origin:
+                    - 0
+                    - 0
+            left_mod_row_m5_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - -9.025
+                            - -100.5125
+                        end:
+                            - 9.025
+                            - -100.5125
+                    right:
+                        type: line
+                        origin:
+                            - 9.025
+                            - -100.5125
+                        end:
+                            - 9.025
+                            - -118.5625
+                    bottom:
+                        type: line
+                        origin:
+                            - 9.025
+                            - -118.5625
+                        end:
+                            - -9.025
+                            - -118.5625
+                    left:
+                        type: line
+                        origin:
+                            - -9.025
+                            - -118.5625
+                        end:
+                            - -9.025
+                            - -100.5125
+                origin:
+                    - 0
+                    - 0
+            left_mod_row_lctrl_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 10.025
+                            - -100.5125
+                        end:
+                            - 28.075000000000003
+                            - -100.5125
+                    right:
+                        type: line
+                        origin:
+                            - 28.075000000000003
+                            - -100.5125
+                        end:
+                            - 28.075000000000003
+                            - -118.5625
+                    bottom:
+                        type: line
+                        origin:
+                            - 28.075000000000003
+                            - -118.5625
+                        end:
+                            - 10.025
+                            - -118.5625
+                    left:
+                        type: line
+                        origin:
+                            - 10.025
+                            - -118.5625
+                        end:
+                            - 10.025
+                            - -100.5125
+                origin:
+                    - 0
+                    - 0
+            left_mod_row_lwin_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 29.075000000000003
+                            - -100.5125
+                        end:
+                            - 47.125
+                            - -100.5125
+                    right:
+                        type: line
+                        origin:
+                            - 47.125
+                            - -100.5125
+                        end:
+                            - 47.125
+                            - -118.5625
+                    bottom:
+                        type: line
+                        origin:
+                            - 47.125
+                            - -118.5625
+                        end:
+                            - 29.075000000000003
+                            - -118.5625
+                    left:
+                        type: line
+                        origin:
+                            - 29.075000000000003
+                            - -118.5625
+                        end:
+                            - 29.075000000000003
+                            - -100.5125
+                origin:
+                    - 0
+                    - 0
+            left_mod_row_lalt_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 48.125
+                            - -100.5125
+                        end:
+                            - 66.175
+                            - -100.5125
+                    right:
+                        type: line
+                        origin:
+                            - 66.175
+                            - -100.5125
+                        end:
+                            - 66.175
+                            - -118.5625
+                    bottom:
+                        type: line
+                        origin:
+                            - 66.175
+                            - -118.5625
+                        end:
+                            - 48.125
+                            - -118.5625
+                    left:
+                        type: line
+                        origin:
+                            - 48.125
+                            - -118.5625
+                        end:
+                            - 48.125
+                            - -100.5125
+                origin:
+                    - 0
+                    - 0
+            left_mod_row_fn_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 67.175
+                            - -100.5125
+                        end:
+                            - 85.225
+                            - -100.5125
+                    right:
+                        type: line
+                        origin:
+                            - 85.225
+                            - -100.5125
+                        end:
+                            - 85.225
+                            - -118.5625
+                    bottom:
+                        type: line
+                        origin:
+                            - 85.225
+                            - -118.5625
+                        end:
+                            - 67.175
+                            - -118.5625
+                    left:
+                        type: line
+                        origin:
+                            - 67.175
+                            - -118.5625
+                        end:
+                            - 67.175
+                            - -100.5125
+                origin:
+                    - 0
+                    - 0
+            left_mod_row_lspace_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 86.225
+                            - -100.5125
+                        end:
+                            - 104.27499999999999
+                            - -100.5125
+                    right:
+                        type: line
+                        origin:
+                            - 104.27499999999999
+                            - -100.5125
+                        end:
+                            - 104.27499999999999
+                            - -118.5625
+                    bottom:
+                        type: line
+                        origin:
+                            - 104.27499999999999
+                            - -118.5625
+                        end:
+                            - 86.225
+                            - -118.5625
+                    left:
+                        type: line
+                        origin:
+                            - 86.225
+                            - -118.5625
+                        end:
+                            - 86.225
+                            - -100.5125
+                origin:
+                    - 0
+                    - 0
+            right_fn_row_f7_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 14.7875
+                            - 9.025
+                        end:
+                            - 32.8375
+                            - 9.025
+                    right:
+                        type: line
+                        origin:
+                            - 32.8375
+                            - 9.025
+                        end:
+                            - 32.8375
+                            - -9.025
+                    bottom:
+                        type: line
+                        origin:
+                            - 32.8375
+                            - -9.025
+                        end:
+                            - 14.7875
+                            - -9.025
+                    left:
+                        type: line
+                        origin:
+                            - 14.7875
+                            - -9.025
+                        end:
+                            - 14.7875
+                            - 9.025
+                origin:
+                    - 0
+                    - 0
+            right_fn_row_f8_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 33.8375
+                            - 9.025
+                        end:
+                            - 51.8875
+                            - 9.025
+                    right:
+                        type: line
+                        origin:
+                            - 51.8875
+                            - 9.025
+                        end:
+                            - 51.8875
+                            - -9.025
+                    bottom:
+                        type: line
+                        origin:
+                            - 51.8875
+                            - -9.025
+                        end:
+                            - 33.8375
+                            - -9.025
+                    left:
+                        type: line
+                        origin:
+                            - 33.8375
+                            - -9.025
+                        end:
+                            - 33.8375
+                            - 9.025
+                origin:
+                    - 0
+                    - 0
+            right_fn_row_f9_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 52.8875
+                            - 9.025
+                        end:
+                            - 70.9375
+                            - 9.025
+                    right:
+                        type: line
+                        origin:
+                            - 70.9375
+                            - 9.025
+                        end:
+                            - 70.9375
+                            - -9.025
+                    bottom:
+                        type: line
+                        origin:
+                            - 70.9375
+                            - -9.025
+                        end:
+                            - 52.8875
+                            - -9.025
+                    left:
+                        type: line
+                        origin:
+                            - 52.8875
+                            - -9.025
+                        end:
+                            - 52.8875
+                            - 9.025
+                origin:
+                    - 0
+                    - 0
+            right_fn_row_f10_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 71.9375
+                            - 9.025
+                        end:
+                            - 89.9875
+                            - 9.025
+                    right:
+                        type: line
+                        origin:
+                            - 89.9875
+                            - 9.025
+                        end:
+                            - 89.9875
+                            - -9.025
+                    bottom:
+                        type: line
+                        origin:
+                            - 89.9875
+                            - -9.025
+                        end:
+                            - 71.9375
+                            - -9.025
+                    left:
+                        type: line
+                        origin:
+                            - 71.9375
+                            - -9.025
+                        end:
+                            - 71.9375
+                            - 9.025
+                origin:
+                    - 0
+                    - 0
+            right_fn_row_f11_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 90.9875
+                            - 9.025
+                        end:
+                            - 109.0375
+                            - 9.025
+                    right:
+                        type: line
+                        origin:
+                            - 109.0375
+                            - 9.025
+                        end:
+                            - 109.0375
+                            - -9.025
+                    bottom:
+                        type: line
+                        origin:
+                            - 109.0375
+                            - -9.025
+                        end:
+                            - 90.9875
+                            - -9.025
+                    left:
+                        type: line
+                        origin:
+                            - 90.9875
+                            - -9.025
+                        end:
+                            - 90.9875
+                            - 9.025
+                origin:
+                    - 0
+                    - 0
+            right_fn_row_f12_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 110.0375
+                            - 9.025
+                        end:
+                            - 128.0875
+                            - 9.025
+                    right:
+                        type: line
+                        origin:
+                            - 128.0875
+                            - 9.025
+                        end:
+                            - 128.0875
+                            - -9.025
+                    bottom:
+                        type: line
+                        origin:
+                            - 128.0875
+                            - -9.025
+                        end:
+                            - 110.0375
+                            - -9.025
+                    left:
+                        type: line
+                        origin:
+                            - 110.0375
+                            - -9.025
+                        end:
+                            - 110.0375
+                            - 9.025
+                origin:
+                    - 0
+                    - 0
+            right_fn_row_ins_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 129.0875
+                            - 9.025
+                        end:
+                            - 147.13750000000002
+                            - 9.025
+                    right:
+                        type: line
+                        origin:
+                            - 147.13750000000002
+                            - 9.025
+                        end:
+                            - 147.13750000000002
+                            - -9.025
+                    bottom:
+                        type: line
+                        origin:
+                            - 147.13750000000002
+                            - -9.025
+                        end:
+                            - 129.0875
+                            - -9.025
+                    left:
+                        type: line
+                        origin:
+                            - 129.0875
+                            - -9.025
+                        end:
+                            - 129.0875
+                            - 9.025
+                origin:
+                    - 0
+                    - 0
+            right_fn_row_del_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 148.1375
+                            - 9.025
+                        end:
+                            - 166.1875
+                            - 9.025
+                    right:
+                        type: line
+                        origin:
+                            - 166.1875
+                            - 9.025
+                        end:
+                            - 166.1875
+                            - -9.025
+                    bottom:
+                        type: line
+                        origin:
+                            - 166.1875
+                            - -9.025
+                        end:
+                            - 148.1375
+                            - -9.025
+                    left:
+                        type: line
+                        origin:
+                            - 148.1375
+                            - -9.025
+                        end:
+                            - 148.1375
+                            - 9.025
+                origin:
+                    - 0
+                    - 0
+            right_num_row_n7_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 14.7875
+                            - -24.312499999999996
+                        end:
+                            - 32.8375
+                            - -24.312499999999996
+                    right:
+                        type: line
+                        origin:
+                            - 32.8375
+                            - -24.312499999999996
+                        end:
+                            - 32.8375
+                            - -42.3625
+                    bottom:
+                        type: line
+                        origin:
+                            - 32.8375
+                            - -42.3625
+                        end:
+                            - 14.7875
+                            - -42.3625
+                    left:
+                        type: line
+                        origin:
+                            - 14.7875
+                            - -42.3625
+                        end:
+                            - 14.7875
+                            - -24.312499999999996
+                origin:
+                    - 0
+                    - 0
+            right_num_row_n8_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 33.8375
+                            - -24.312499999999996
+                        end:
+                            - 51.8875
+                            - -24.312499999999996
+                    right:
+                        type: line
+                        origin:
+                            - 51.8875
+                            - -24.312499999999996
+                        end:
+                            - 51.8875
+                            - -42.3625
+                    bottom:
+                        type: line
+                        origin:
+                            - 51.8875
+                            - -42.3625
+                        end:
+                            - 33.8375
+                            - -42.3625
+                    left:
+                        type: line
+                        origin:
+                            - 33.8375
+                            - -42.3625
+                        end:
+                            - 33.8375
+                            - -24.312499999999996
+                origin:
+                    - 0
+                    - 0
+            right_num_row_n9_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 52.8875
+                            - -24.312499999999996
+                        end:
+                            - 70.9375
+                            - -24.312499999999996
+                    right:
+                        type: line
+                        origin:
+                            - 70.9375
+                            - -24.312499999999996
+                        end:
+                            - 70.9375
+                            - -42.3625
+                    bottom:
+                        type: line
+                        origin:
+                            - 70.9375
+                            - -42.3625
+                        end:
+                            - 52.8875
+                            - -42.3625
+                    left:
+                        type: line
+                        origin:
+                            - 52.8875
+                            - -42.3625
+                        end:
+                            - 52.8875
+                            - -24.312499999999996
+                origin:
+                    - 0
+                    - 0
+            right_num_row_n0_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 71.9375
+                            - -24.312499999999996
+                        end:
+                            - 89.9875
+                            - -24.312499999999996
+                    right:
+                        type: line
+                        origin:
+                            - 89.9875
+                            - -24.312499999999996
+                        end:
+                            - 89.9875
+                            - -42.3625
+                    bottom:
+                        type: line
+                        origin:
+                            - 89.9875
+                            - -42.3625
+                        end:
+                            - 71.9375
+                            - -42.3625
+                    left:
+                        type: line
+                        origin:
+                            - 71.9375
+                            - -42.3625
+                        end:
+                            - 71.9375
+                            - -24.312499999999996
+                origin:
+                    - 0
+                    - 0
+            right_num_row_minus_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 90.9875
+                            - -24.312499999999996
+                        end:
+                            - 109.0375
+                            - -24.312499999999996
+                    right:
+                        type: line
+                        origin:
+                            - 109.0375
+                            - -24.312499999999996
+                        end:
+                            - 109.0375
+                            - -42.3625
+                    bottom:
+                        type: line
+                        origin:
+                            - 109.0375
+                            - -42.3625
+                        end:
+                            - 90.9875
+                            - -42.3625
+                    left:
+                        type: line
+                        origin:
+                            - 90.9875
+                            - -42.3625
+                        end:
+                            - 90.9875
+                            - -24.312499999999996
+                origin:
+                    - 0
+                    - 0
+            right_num_row_equal_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 110.0375
+                            - -24.312499999999996
+                        end:
+                            - 128.0875
+                            - -24.312499999999996
+                    right:
+                        type: line
+                        origin:
+                            - 128.0875
+                            - -24.312499999999996
+                        end:
+                            - 128.0875
+                            - -42.3625
+                    bottom:
+                        type: line
+                        origin:
+                            - 128.0875
+                            - -42.3625
+                        end:
+                            - 110.0375
+                            - -42.3625
+                    left:
+                        type: line
+                        origin:
+                            - 110.0375
+                            - -42.3625
+                        end:
+                            - 110.0375
+                            - -24.312499999999996
+                origin:
+                    - 0
+                    - 0
+            right_num_row_bspace_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 129.0875
+                            - -24.312499999999996
+                        end:
+                            - 147.13750000000002
+                            - -24.312499999999996
+                    right:
+                        type: line
+                        origin:
+                            - 147.13750000000002
+                            - -24.312499999999996
+                        end:
+                            - 147.13750000000002
+                            - -42.3625
+                    bottom:
+                        type: line
+                        origin:
+                            - 147.13750000000002
+                            - -42.3625
+                        end:
+                            - 129.0875
+                            - -42.3625
+                    left:
+                        type: line
+                        origin:
+                            - 129.0875
+                            - -42.3625
+                        end:
+                            - 129.0875
+                            - -24.312499999999996
+                origin:
+                    - 0
+                    - 0
+            right_num_row_pgup_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 148.1375
+                            - -24.312499999999996
+                        end:
+                            - 166.1875
+                            - -24.312499999999996
+                    right:
+                        type: line
+                        origin:
+                            - 166.1875
+                            - -24.312499999999996
+                        end:
+                            - 166.1875
+                            - -42.3625
+                    bottom:
+                        type: line
+                        origin:
+                            - 166.1875
+                            - -42.3625
+                        end:
+                            - 148.1375
+                            - -42.3625
+                    left:
+                        type: line
+                        origin:
+                            - 148.1375
+                            - -42.3625
+                        end:
+                            - 148.1375
+                            - -24.312499999999996
+                origin:
+                    - 0
+                    - 0
+            right_top_row_y_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 5.262499999999999
+                            - -43.3625
+                        end:
+                            - 23.3125
+                            - -43.3625
+                    right:
+                        type: line
+                        origin:
+                            - 23.3125
+                            - -43.3625
+                        end:
+                            - 23.3125
+                            - -61.4125
+                    bottom:
+                        type: line
+                        origin:
+                            - 23.3125
+                            - -61.4125
+                        end:
+                            - 5.262499999999999
+                            - -61.4125
+                    left:
+                        type: line
+                        origin:
+                            - 5.262499999999999
+                            - -61.4125
+                        end:
+                            - 5.262499999999999
+                            - -43.3625
+                origin:
+                    - 0
+                    - 0
+            right_top_row_u_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 24.3125
+                            - -43.3625
+                        end:
+                            - 42.3625
+                            - -43.3625
+                    right:
+                        type: line
+                        origin:
+                            - 42.3625
+                            - -43.3625
+                        end:
+                            - 42.3625
+                            - -61.4125
+                    bottom:
+                        type: line
+                        origin:
+                            - 42.3625
+                            - -61.4125
+                        end:
+                            - 24.3125
+                            - -61.4125
+                    left:
+                        type: line
+                        origin:
+                            - 24.3125
+                            - -61.4125
+                        end:
+                            - 24.3125
+                            - -43.3625
+                origin:
+                    - 0
+                    - 0
+            right_top_row_i_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 43.362500000000004
+                            - -43.3625
+                        end:
+                            - 61.41250000000001
+                            - -43.3625
+                    right:
+                        type: line
+                        origin:
+                            - 61.41250000000001
+                            - -43.3625
+                        end:
+                            - 61.41250000000001
+                            - -61.4125
+                    bottom:
+                        type: line
+                        origin:
+                            - 61.41250000000001
+                            - -61.4125
+                        end:
+                            - 43.362500000000004
+                            - -61.4125
+                    left:
+                        type: line
+                        origin:
+                            - 43.362500000000004
+                            - -61.4125
+                        end:
+                            - 43.362500000000004
+                            - -43.3625
+                origin:
+                    - 0
+                    - 0
+            right_top_row_o_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 62.4125
+                            - -43.3625
+                        end:
+                            - 80.4625
+                            - -43.3625
+                    right:
+                        type: line
+                        origin:
+                            - 80.4625
+                            - -43.3625
+                        end:
+                            - 80.4625
+                            - -61.4125
+                    bottom:
+                        type: line
+                        origin:
+                            - 80.4625
+                            - -61.4125
+                        end:
+                            - 62.4125
+                            - -61.4125
+                    left:
+                        type: line
+                        origin:
+                            - 62.4125
+                            - -61.4125
+                        end:
+                            - 62.4125
+                            - -43.3625
+                origin:
+                    - 0
+                    - 0
+            right_top_row_p_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 81.46249999999999
+                            - -43.3625
+                        end:
+                            - 99.51249999999999
+                            - -43.3625
+                    right:
+                        type: line
+                        origin:
+                            - 99.51249999999999
+                            - -43.3625
+                        end:
+                            - 99.51249999999999
+                            - -61.4125
+                    bottom:
+                        type: line
+                        origin:
+                            - 99.51249999999999
+                            - -61.4125
+                        end:
+                            - 81.46249999999999
+                            - -61.4125
+                    left:
+                        type: line
+                        origin:
+                            - 81.46249999999999
+                            - -61.4125
+                        end:
+                            - 81.46249999999999
+                            - -43.3625
+                origin:
+                    - 0
+                    - 0
+            right_top_row_lbrace_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 100.51249999999999
+                            - -43.3625
+                        end:
+                            - 118.56249999999999
+                            - -43.3625
+                    right:
+                        type: line
+                        origin:
+                            - 118.56249999999999
+                            - -43.3625
+                        end:
+                            - 118.56249999999999
+                            - -61.4125
+                    bottom:
+                        type: line
+                        origin:
+                            - 118.56249999999999
+                            - -61.4125
+                        end:
+                            - 100.51249999999999
+                            - -61.4125
+                    left:
+                        type: line
+                        origin:
+                            - 100.51249999999999
+                            - -61.4125
+                        end:
+                            - 100.51249999999999
+                            - -43.3625
+                origin:
+                    - 0
+                    - 0
+            right_top_row_rbrace_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 119.5625
+                            - -43.3625
+                        end:
+                            - 137.6125
+                            - -43.3625
+                    right:
+                        type: line
+                        origin:
+                            - 137.6125
+                            - -43.3625
+                        end:
+                            - 137.6125
+                            - -61.4125
+                    bottom:
+                        type: line
+                        origin:
+                            - 137.6125
+                            - -61.4125
+                        end:
+                            - 119.5625
+                            - -61.4125
+                    left:
+                        type: line
+                        origin:
+                            - 119.5625
+                            - -61.4125
+                        end:
+                            - 119.5625
+                            - -43.3625
+                origin:
+                    - 0
+                    - 0
+            right_top_row_bslash_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 138.61249999999998
+                            - -43.3625
+                        end:
+                            - 156.6625
+                            - -43.3625
+                    right:
+                        type: line
+                        origin:
+                            - 156.6625
+                            - -43.3625
+                        end:
+                            - 156.6625
+                            - -61.4125
+                    bottom:
+                        type: line
+                        origin:
+                            - 156.6625
+                            - -61.4125
+                        end:
+                            - 138.61249999999998
+                            - -61.4125
+                    left:
+                        type: line
+                        origin:
+                            - 138.61249999999998
+                            - -61.4125
+                        end:
+                            - 138.61249999999998
+                            - -43.3625
+                origin:
+                    - 0
+                    - 0
+            right_top_row_pgdn_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 157.6625
+                            - -43.3625
+                        end:
+                            - 175.7125
+                            - -43.3625
+                    right:
+                        type: line
+                        origin:
+                            - 175.7125
+                            - -43.3625
+                        end:
+                            - 175.7125
+                            - -61.4125
+                    bottom:
+                        type: line
+                        origin:
+                            - 175.7125
+                            - -61.4125
+                        end:
+                            - 157.6625
+                            - -61.4125
+                    left:
+                        type: line
+                        origin:
+                            - 157.6625
+                            - -61.4125
+                        end:
+                            - 157.6625
+                            - -43.3625
+                origin:
+                    - 0
+                    - 0
+            right_home_row_h_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 0.5
+                            - -62.41250000000001
+                        end:
+                            - 18.55
+                            - -62.41250000000001
+                    right:
+                        type: line
+                        origin:
+                            - 18.55
+                            - -62.41250000000001
+                        end:
+                            - 18.55
+                            - -80.4625
+                    bottom:
+                        type: line
+                        origin:
+                            - 18.55
+                            - -80.4625
+                        end:
+                            - 0.5
+                            - -80.4625
+                    left:
+                        type: line
+                        origin:
+                            - 0.5
+                            - -80.4625
+                        end:
+                            - 0.5
+                            - -62.41250000000001
+                origin:
+                    - 0
+                    - 0
+            right_home_row_j_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 19.550000000000004
+                            - -62.41250000000001
+                        end:
+                            - 37.60000000000001
+                            - -62.41250000000001
+                    right:
+                        type: line
+                        origin:
+                            - 37.60000000000001
+                            - -62.41250000000001
+                        end:
+                            - 37.60000000000001
+                            - -80.4625
+                    bottom:
+                        type: line
+                        origin:
+                            - 37.60000000000001
+                            - -80.4625
+                        end:
+                            - 19.550000000000004
+                            - -80.4625
+                    left:
+                        type: line
+                        origin:
+                            - 19.550000000000004
+                            - -80.4625
+                        end:
+                            - 19.550000000000004
+                            - -62.41250000000001
+                origin:
+                    - 0
+                    - 0
+            right_home_row_k_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 38.6
+                            - -62.41250000000001
+                        end:
+                            - 56.650000000000006
+                            - -62.41250000000001
+                    right:
+                        type: line
+                        origin:
+                            - 56.650000000000006
+                            - -62.41250000000001
+                        end:
+                            - 56.650000000000006
+                            - -80.4625
+                    bottom:
+                        type: line
+                        origin:
+                            - 56.650000000000006
+                            - -80.4625
+                        end:
+                            - 38.6
+                            - -80.4625
+                    left:
+                        type: line
+                        origin:
+                            - 38.6
+                            - -80.4625
+                        end:
+                            - 38.6
+                            - -62.41250000000001
+                origin:
+                    - 0
+                    - 0
+            right_home_row_l_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 57.65
+                            - -62.41250000000001
+                        end:
+                            - 75.7
+                            - -62.41250000000001
+                    right:
+                        type: line
+                        origin:
+                            - 75.7
+                            - -62.41250000000001
+                        end:
+                            - 75.7
+                            - -80.4625
+                    bottom:
+                        type: line
+                        origin:
+                            - 75.7
+                            - -80.4625
+                        end:
+                            - 57.65
+                            - -80.4625
+                    left:
+                        type: line
+                        origin:
+                            - 57.65
+                            - -80.4625
+                        end:
+                            - 57.65
+                            - -62.41250000000001
+                origin:
+                    - 0
+                    - 0
+            right_home_row_semi_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 76.7
+                            - -62.41250000000001
+                        end:
+                            - 94.75
+                            - -62.41250000000001
+                    right:
+                        type: line
+                        origin:
+                            - 94.75
+                            - -62.41250000000001
+                        end:
+                            - 94.75
+                            - -80.4625
+                    bottom:
+                        type: line
+                        origin:
+                            - 94.75
+                            - -80.4625
+                        end:
+                            - 76.7
+                            - -80.4625
+                    left:
+                        type: line
+                        origin:
+                            - 76.7
+                            - -80.4625
+                        end:
+                            - 76.7
+                            - -62.41250000000001
+                origin:
+                    - 0
+                    - 0
+            right_home_row_quote_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 95.75
+                            - -62.41250000000001
+                        end:
+                            - 113.8
+                            - -62.41250000000001
+                    right:
+                        type: line
+                        origin:
+                            - 113.8
+                            - -62.41250000000001
+                        end:
+                            - 113.8
+                            - -80.4625
+                    bottom:
+                        type: line
+                        origin:
+                            - 113.8
+                            - -80.4625
+                        end:
+                            - 95.75
+                            - -80.4625
+                    left:
+                        type: line
+                        origin:
+                            - 95.75
+                            - -80.4625
+                        end:
+                            - 95.75
+                            - -62.41250000000001
+                origin:
+                    - 0
+                    - 0
+            right_home_row_enter_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 114.8
+                            - -62.41250000000001
+                        end:
+                            - 132.85
+                            - -62.41250000000001
+                    right:
+                        type: line
+                        origin:
+                            - 132.85
+                            - -62.41250000000001
+                        end:
+                            - 132.85
+                            - -80.4625
+                    bottom:
+                        type: line
+                        origin:
+                            - 132.85
+                            - -80.4625
+                        end:
+                            - 114.8
+                            - -80.4625
+                    left:
+                        type: line
+                        origin:
+                            - 114.8
+                            - -80.4625
+                        end:
+                            - 114.8
+                            - -62.41250000000001
+                origin:
+                    - 0
+                    - 0
+            right_home_row_home_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 133.85
+                            - -62.41250000000001
+                        end:
+                            - 151.9
+                            - -62.41250000000001
+                    right:
+                        type: line
+                        origin:
+                            - 151.9
+                            - -62.41250000000001
+                        end:
+                            - 151.9
+                            - -80.4625
+                    bottom:
+                        type: line
+                        origin:
+                            - 151.9
+                            - -80.4625
+                        end:
+                            - 133.85
+                            - -80.4625
+                    left:
+                        type: line
+                        origin:
+                            - 133.85
+                            - -80.4625
+                        end:
+                            - 133.85
+                            - -62.41250000000001
+                origin:
+                    - 0
+                    - 0
+            right_bot_row_n_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - -9.025
+                            - -81.4625
+                        end:
+                            - 9.025
+                            - -81.4625
+                    right:
+                        type: line
+                        origin:
+                            - 9.025
+                            - -81.4625
+                        end:
+                            - 9.025
+                            - -99.5125
+                    bottom:
+                        type: line
+                        origin:
+                            - 9.025
+                            - -99.5125
+                        end:
+                            - -9.025
+                            - -99.5125
+                    left:
+                        type: line
+                        origin:
+                            - -9.025
+                            - -99.5125
+                        end:
+                            - -9.025
+                            - -81.4625
+                origin:
+                    - 0
+                    - 0
+            right_bot_row_m_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 10.025
+                            - -81.4625
+                        end:
+                            - 28.075000000000003
+                            - -81.4625
+                    right:
+                        type: line
+                        origin:
+                            - 28.075000000000003
+                            - -81.4625
+                        end:
+                            - 28.075000000000003
+                            - -99.5125
+                    bottom:
+                        type: line
+                        origin:
+                            - 28.075000000000003
+                            - -99.5125
+                        end:
+                            - 10.025
+                            - -99.5125
+                    left:
+                        type: line
+                        origin:
+                            - 10.025
+                            - -99.5125
+                        end:
+                            - 10.025
+                            - -81.4625
+                origin:
+                    - 0
+                    - 0
+            right_bot_row_comma_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 29.075000000000003
+                            - -81.4625
+                        end:
+                            - 47.125
+                            - -81.4625
+                    right:
+                        type: line
+                        origin:
+                            - 47.125
+                            - -81.4625
+                        end:
+                            - 47.125
+                            - -99.5125
+                    bottom:
+                        type: line
+                        origin:
+                            - 47.125
+                            - -99.5125
+                        end:
+                            - 29.075000000000003
+                            - -99.5125
+                    left:
+                        type: line
+                        origin:
+                            - 29.075000000000003
+                            - -99.5125
+                        end:
+                            - 29.075000000000003
+                            - -81.4625
+                origin:
+                    - 0
+                    - 0
+            right_bot_row_dot_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 48.125
+                            - -81.4625
+                        end:
+                            - 66.175
+                            - -81.4625
+                    right:
+                        type: line
+                        origin:
+                            - 66.175
+                            - -81.4625
+                        end:
+                            - 66.175
+                            - -99.5125
+                    bottom:
+                        type: line
+                        origin:
+                            - 66.175
+                            - -99.5125
+                        end:
+                            - 48.125
+                            - -99.5125
+                    left:
+                        type: line
+                        origin:
+                            - 48.125
+                            - -99.5125
+                        end:
+                            - 48.125
+                            - -81.4625
+                origin:
+                    - 0
+                    - 0
+            right_bot_row_slash_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 67.175
+                            - -81.4625
+                        end:
+                            - 85.225
+                            - -81.4625
+                    right:
+                        type: line
+                        origin:
+                            - 85.225
+                            - -81.4625
+                        end:
+                            - 85.225
+                            - -99.5125
+                    bottom:
+                        type: line
+                        origin:
+                            - 85.225
+                            - -99.5125
+                        end:
+                            - 67.175
+                            - -99.5125
+                    left:
+                        type: line
+                        origin:
+                            - 67.175
+                            - -99.5125
+                        end:
+                            - 67.175
+                            - -81.4625
+                origin:
+                    - 0
+                    - 0
+            right_bot_row_rshift_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 86.225
+                            - -81.4625
+                        end:
+                            - 104.27499999999999
+                            - -81.4625
+                    right:
+                        type: line
+                        origin:
+                            - 104.27499999999999
+                            - -81.4625
+                        end:
+                            - 104.27499999999999
+                            - -99.5125
+                    bottom:
+                        type: line
+                        origin:
+                            - 104.27499999999999
+                            - -99.5125
+                        end:
+                            - 86.225
+                            - -99.5125
+                    left:
+                        type: line
+                        origin:
+                            - 86.225
+                            - -99.5125
+                        end:
+                            - 86.225
+                            - -81.4625
+                origin:
+                    - 0
+                    - 0
+            right_bot_row_up_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 105.27499999999999
+                            - -81.4625
+                        end:
+                            - 123.32499999999999
+                            - -81.4625
+                    right:
+                        type: line
+                        origin:
+                            - 123.32499999999999
+                            - -81.4625
+                        end:
+                            - 123.32499999999999
+                            - -99.5125
+                    bottom:
+                        type: line
+                        origin:
+                            - 123.32499999999999
+                            - -99.5125
+                        end:
+                            - 105.27499999999999
+                            - -99.5125
+                    left:
+                        type: line
+                        origin:
+                            - 105.27499999999999
+                            - -99.5125
+                        end:
+                            - 105.27499999999999
+                            - -81.4625
+                origin:
+                    - 0
+                    - 0
+            right_mod_row_rspace_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - -9.025
+                            - -100.5125
+                        end:
+                            - 9.025
+                            - -100.5125
+                    right:
+                        type: line
+                        origin:
+                            - 9.025
+                            - -100.5125
+                        end:
+                            - 9.025
+                            - -118.5625
+                    bottom:
+                        type: line
+                        origin:
+                            - 9.025
+                            - -118.5625
+                        end:
+                            - -9.025
+                            - -118.5625
+                    left:
+                        type: line
+                        origin:
+                            - -9.025
+                            - -118.5625
+                        end:
+                            - -9.025
+                            - -100.5125
+                origin:
+                    - 0
+                    - 0
+            right_mod_row_rwin_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 10.025
+                            - -100.5125
+                        end:
+                            - 28.075000000000003
+                            - -100.5125
+                    right:
+                        type: line
+                        origin:
+                            - 28.075000000000003
+                            - -100.5125
+                        end:
+                            - 28.075000000000003
+                            - -118.5625
+                    bottom:
+                        type: line
+                        origin:
+                            - 28.075000000000003
+                            - -118.5625
+                        end:
+                            - 10.025
+                            - -118.5625
+                    left:
+                        type: line
+                        origin:
+                            - 10.025
+                            - -118.5625
+                        end:
+                            - 10.025
+                            - -100.5125
+                origin:
+                    - 0
+                    - 0
+            right_mod_row_menu_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 29.075000000000003
+                            - -100.5125
+                        end:
+                            - 47.125
+                            - -100.5125
+                    right:
+                        type: line
+                        origin:
+                            - 47.125
+                            - -100.5125
+                        end:
+                            - 47.125
+                            - -118.5625
+                    bottom:
+                        type: line
+                        origin:
+                            - 47.125
+                            - -118.5625
+                        end:
+                            - 29.075000000000003
+                            - -118.5625
+                    left:
+                        type: line
+                        origin:
+                            - 29.075000000000003
+                            - -118.5625
+                        end:
+                            - 29.075000000000003
+                            - -100.5125
+                origin:
+                    - 0
+                    - 0
+            right_mod_row_rctrl_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 48.125
+                            - -100.5125
+                        end:
+                            - 66.175
+                            - -100.5125
+                    right:
+                        type: line
+                        origin:
+                            - 66.175
+                            - -100.5125
+                        end:
+                            - 66.175
+                            - -118.5625
+                    bottom:
+                        type: line
+                        origin:
+                            - 66.175
+                            - -118.5625
+                        end:
+                            - 48.125
+                            - -118.5625
+                    left:
+                        type: line
+                        origin:
+                            - 48.125
+                            - -118.5625
+                        end:
+                            - 48.125
+                            - -100.5125
+                origin:
+                    - 0
+                    - 0
+            right_mod_row_left_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 67.175
+                            - -100.5125
+                        end:
+                            - 85.225
+                            - -100.5125
+                    right:
+                        type: line
+                        origin:
+                            - 85.225
+                            - -100.5125
+                        end:
+                            - 85.225
+                            - -118.5625
+                    bottom:
+                        type: line
+                        origin:
+                            - 85.225
+                            - -118.5625
+                        end:
+                            - 67.175
+                            - -118.5625
+                    left:
+                        type: line
+                        origin:
+                            - 67.175
+                            - -118.5625
+                        end:
+                            - 67.175
+                            - -100.5125
+                origin:
+                    - 0
+                    - 0
+            right_mod_row_down_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 86.225
+                            - -100.5125
+                        end:
+                            - 104.27499999999999
+                            - -100.5125
+                    right:
+                        type: line
+                        origin:
+                            - 104.27499999999999
+                            - -100.5125
+                        end:
+                            - 104.27499999999999
+                            - -118.5625
+                    bottom:
+                        type: line
+                        origin:
+                            - 104.27499999999999
+                            - -118.5625
+                        end:
+                            - 86.225
+                            - -118.5625
+                    left:
+                        type: line
+                        origin:
+                            - 86.225
+                            - -118.5625
+                        end:
+                            - 86.225
+                            - -100.5125
+                origin:
+                    - 0
+                    - 0
+            right_mod_row_right_only:
+                paths:
+                    top:
+                        type: line
+                        origin:
+                            - 105.27499999999999
+                            - -100.5125
+                        end:
+                            - 123.32499999999999
+                            - -100.5125
+                    right:
+                        type: line
+                        origin:
+                            - 123.32499999999999
+                            - -100.5125
+                        end:
+                            - 123.32499999999999
+                            - -118.5625
+                    bottom:
+                        type: line
+                        origin:
+                            - 123.32499999999999
+                            - -118.5625
+                        end:
+                            - 105.27499999999999
+                            - -118.5625
+                    left:
+                        type: line
+                        origin:
+                            - 105.27499999999999
+                            - -118.5625
+                        end:
+                            - 105.27499999999999
+                            - -100.5125
+                origin:
+                    - 0
+                    - 0
+        origin:
+            - 0
+            - 0
+units: mm
+origin:
+    - 0
+    - 0

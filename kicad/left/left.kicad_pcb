@@ -10,22 +10,22 @@
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)
-		(9 "F.Adhes" user)
-		(11 "B.Adhes" user)
+		(9 "F.Adhes" user "F.Adhesive")
+		(11 "B.Adhes" user "B.Adhesive")
 		(13 "F.Paste" user)
 		(15 "B.Paste" user)
-		(5 "F.SilkS" user)
-		(7 "B.SilkS" user)
+		(5 "F.SilkS" user "F.Silkscreen")
+		(7 "B.SilkS" user "B.Silkscreen")
 		(1 "F.Mask" user)
 		(3 "B.Mask" user)
-		(17 "Dwgs.User" user)
-		(19 "Cmts.User" user)
-		(21 "Eco1.User" user)
-		(23 "Eco2.User" user)
+		(17 "Dwgs.User" user "User.Drawings")
+		(19 "Cmts.User" user "User.Comments")
+		(21 "Eco1.User" user "User.Eco1")
+		(23 "Eco2.User" user "User.Eco2")
 		(25 "Edge.Cuts" user)
 		(27 "Margin" user)
-		(31 "F.CrtYd" user)
-		(29 "B.CrtYd" user)
+		(31 "F.CrtYd" user "F.Courtyard")
+		(29 "B.CrtYd" user "B.Courtyard")
 		(35 "F.Fab" user)
 		(33 "B.Fab" user)
 		(39 "User.1" user)
@@ -9368,31 +9368,6 @@
 			(uuid "b9f85402-460b-4de7-8dbd-3565aa5f031c")
 		)
 		(embedded_fonts no)
-	)
-	(group "left"
-		(uuid "f74f7b0e-0b48-4db6-b637-fb0f72325972")
-		(members "01108b18-a21e-4473-9375-4b57e41b63d8" "04c92028-75f4-4f5d-880d-02cddcf398b3"
-			"052efff1-d374-4bf1-a069-c887c5f48d4d" "0bbe33ad-44d4-4c4c-abd0-cfadbebb9ea7"
-			"0e0a04ff-feea-4c6e-9566-fe13934d99d0" "14308607-793a-41eb-81eb-2ec337652e45"
-			"198d8ece-762d-4d02-b49a-8e3fd492c451" "1b1da3e6-067f-4ff5-97ac-8af893546f22"
-			"1ede81c0-c887-48d2-a060-f673e54d40da" "1fb5d77e-0226-4d26-acea-2f27f9f4cda0"
-			"2ac48500-c3b1-4321-8f22-d2642eefc2e2" "2fa8dc06-bdba-4d94-adc3-9ef2d44b6e34"
-			"34589689-d295-4168-9d99-8d046fb41ff8" "3883851a-9d32-4733-9019-e13cd7fa3add"
-			"402053f4-cf3c-447b-b55d-53685327c98c" "41783cb8-70a9-454e-ae6c-d78d9e6e96cd"
-			"521c0f5e-aaa5-495a-ace0-8bdb781b08f3" "55d84a16-7d95-4406-b25e-ca6c4299a43a"
-			"57512948-121e-4a57-8c0d-bdd301c7d33c" "5ea48dd6-f4ba-454d-b189-11adc2f816ac"
-			"5f2ebae8-9500-4112-8b95-21943456972f" "6231961c-2901-462f-89ec-5b885cb12173"
-			"6d2b177c-088e-4245-9307-7f28cf5a642e" "7bfb8a5b-67c5-4646-bbbc-7be50041fe8e"
-			"84d04f52-cb97-4fe1-a9e2-947615ec2ca0" "8a0998ca-670f-4bef-a094-66b97a37b882"
-			"9bf59c5e-fd53-460d-86f8-efc79b339ee7" "acc885fe-ab44-4c8a-a2ed-58960bec2252"
-			"ae850fd5-b360-4f30-9c95-78d937f72f9f" "b63ed2cb-baee-40ff-94f3-0617db2b97f1"
-			"b8b0b0e6-e8e9-45dd-b92b-d640defc1aa6" "bceb3929-79e1-4021-926a-5d8978c853a8"
-			"c6d92cc0-d544-483c-b668-676407b128bb" "ca5f88f3-82ff-4dda-b222-292ed0b13216"
-			"cb43f956-9344-41b7-ab4c-1acbc0230786" "d373c136-e4d0-48ed-a766-bc888287dd8b"
-			"d861e9b9-c494-44a6-890b-9b0d208d89b5" "d952d8ff-47c8-48bb-9e14-972271043a3b"
-			"e47decc9-8f23-4499-934f-33294c64a659" "e6d9f5bc-3877-4a97-9ebb-75f60fac2104"
-			"f875ed64-d4d7-4a0c-925e-dd73b39c8d04" "fc312ddd-0834-4ebb-9279-2325067dcc5a"
-		)
 	)
 	(embedded_fonts no)
 )
